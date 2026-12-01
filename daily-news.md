@@ -1,60 +1,60 @@
 # 今日世界新闻
 
-更新时间：2026年11月30日 11:52（北京时间）
+更新时间：2026年12月01日 19:23（北京时间）
 
 > 免费版：每天自动收集公开新闻源，只显示标题、来源、时间和原文链接，不使用付费 AI 服务。
 
 ## 世界时政
-- [Watch: Questions remain as People's Party claims victory in Spain's election](https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss)（Mon, 30 Nov 2026 02:40:09 GMT） · BBC World
-- [North Korean barbecue boom points to cash influx from war and cyber-crime](https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss)（Sun, 29 Nov 2026 23:19:35 GMT） · BBC World
-- [Kim Jong Un to visit China, says state media](https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss)（Mon, 30 Nov 2026 03:37:32 GMT） · BBC World
-- [What you need to know about Rodrigo Duterte’s historic ICC trial](https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss)（Mon, 30 Nov 2026 02:00:50 GMT） · BBC World
-- [About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say](https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss)（Sun, 29 Nov 2026 17:36:28 GMT） · BBC World
-- [Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?](https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbia-s-pro-vucic-media-machine-begun/a-80074650?maca=en-rss-en-world-4025-rdf)（2026-11-29T19:14:00Z） · DW World
-- [Kurds in the Middle East: Does 2026 mark the end of all political hopes?](https://www.dw.com/en/kurds-in-the-middle-east-does-2026-mark-the-end-of-all-political-hopes/a-80073867?maca=en-rss-en-world-4025-rdf)（2026-11-29T14:33:00Z） · DW World
-- [Why are there so many systems for tracking inequality and deprivation?](https://www.dw.com/en/why-are-there-so-many-systems-for-tracking-inequality-and-deprivation/a-80027986?maca=en-rss-en-world-4025-rdf)（2026-11-29T13:51:00Z） · DW World
-- [Azerbaijan's opposition leader Ali Karimli: A year behind bars](https://www.dw.com/en/azerbaijan-s-opposition-leader-ali-karimli-a-year-behind-bars/a-80036095?maca=en-rss-en-world-4025-rdf)（2026-11-28T12:52:00Z） · DW World
-- [Ukraine's expertise comes in handy for international drone alliances](https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-world-4025-rdf)（2026-11-28T12:52:00Z） · DW World
-- [Israel to seek death penalty for Palestinian in first case under new law](https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss)（Mon, 30 Nov 2026 02:04:11 +0000） · Al Jazeera
-- [ICE agent drags man out of shop, sprays people trying to intervene](https://www.aljazeera.com/video/newsfeed/2026/11/30/ice-agent-drags-man-out-of-shop-sprays-people-trying-to-intervene?traffic_source=rss)（Mon, 30 Nov 2026 01:55:24 +0000） · Al Jazeera
+- [North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing](https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss)（Tue, 01 Dec 2026 10:46:38 GMT） · BBC World
+- [Los Angeles braces for 'life-threatening' storms and flash floods](https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss)（Tue, 01 Dec 2026 11:19:10 GMT） · BBC World
+- [Nvidia's Huang faces national security questions from Congress over alleged China spy](https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss)（Tue, 01 Dec 2026 07:59:30 GMT） · BBC World
+- [US judge pauses planned firing squad execution of Fort Hood attacker](https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss)（Tue, 01 Dec 2026 09:58:55 GMT） · BBC World
+- [Anthropic says it has found potential flaws in encryption technology](https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss)（Tue, 01 Dec 2026 08:40:34 GMT） · BBC World
+- [France's Macron warns US President Trump not to interfere in election](https://www.dw.com/en/france-s-macron-warns-us-president-trump-not-to-interfere-in-election/a-80102781?maca=en-rss-en-world-4025-rdf)（2026-12-01T08:06:00Z） · DW World
+- [Chess: World championship challenger Sindarov wins back-to-back games, takes pole position versus Gukesh](https://www.dw.com/en/chess-world-championship-challenger-sindarov-wins-back-to-back-games-takes-pole-position-versus-gukesh/a-80100989?maca=en-rss-en-world-4025-rdf)（2026-11-30T18:29:00Z） · DW World
+- [Fact check: Old far-right videos falsely linked to Spain vote](https://www.dw.com/en/fact-check-old-far-right-videos-falsely-linked-to-spain-vote/a-80098821?maca=en-rss-en-world-4025-rdf)（2026-11-30T18:24:00Z） · DW World
+- [Will exiled Sheikh Hasina return to Bangladesh in December?](https://www.dw.com/en/will-exiled-sheikh-hasina-return-to-bangladesh-in-december/a-80098599?maca=en-rss-en-world-4025-rdf)（2026-11-30T15:17:00Z） · DW World
+- [France: Appeals court upholds Sarkozy's 5-year conspiracy jail term](https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-world-4025-rdf)（2026-11-30T15:07:00Z） · DW World
+- [Palestine weekly: Israel kills Gaza officials; settlers run amok](https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok?traffic_source=rss)（Tue, 01 Dec 2026 10:55:08 +0000） · Al Jazeera
+- [Uzbekistan’s Sindarov leads Gukesh 4-2 in World Chess Championship](https://www.aljazeera.com/sports/2026/12/1/uzbekistans-sindarov-leads-gukesh-4-2-in-world-chess-championship?traffic_source=rss)（Tue, 01 Dec 2026 10:22:49 +0000） · Al Jazeera
 
 ## 影视娱乐
-- [Korea Box Office: Mystery Thriller ‘White Blast’ Holds Top Spot Ahead of Disney’s ‘Hexed’ and ‘Tristes Tropiques’](https://variety.com/2026/film/box-office/korea-box-office-white-blast-hexed-tristes-tropiques-1236960637/)（Mon, 30 Nov 2026 03:24:22 +0000） · Variety
-- [‘The Gilded Age’ Stars Carrie Coon and Morgan Spector Break Down That Disastrous Presidential Dinner: ‘It’s Devastating for Her’](https://variety.com/2026/tv/news/carrie-coon-morgan-spector-gilded-age-dinner-1236960517/)（Mon, 30 Nov 2026 03:01:00 +0000） · Variety
-- [Candace Cameron Bure Felt ‘Duped’ After Joining ‘The View’ Because She Was Told It Was ‘Steering Away From Politics’: ‘I Came in a Bit Naive’](https://variety.com/2026/tv/news/candace-cameron-bure-the-view-politics-1236960587/)（Mon, 30 Nov 2026 00:25:35 +0000） · Variety
-- [‘Grand Theft Auto IV’ Soundtrack Debuts at No. 1 … and It’s the First Videogame ST Album to Even Reach the Top 20](https://variety.com/2026/music/news/grand-theft-auto-soundtrack-top-billboard-album-chart-1236960574/)（Mon, 30 Nov 2026 00:21:11 +0000） · Variety
-- [Donald Trump Pays Tribute to the Beach Boys’ Mike Love: He Was a ‘Good Friend of Mine’ and a ‘Spectacular Person’](https://variety.com/2026/music/news/donald-trump-pays-tribute-beach-boys-mike-love-1236960538/)（Sun, 29 Nov 2026 23:08:01 +0000） · Variety
-- [Former ‘Below Deck’ Star Alleges “Workplace Harassment” Following Firing, Calls Out Bravo & Bunim/Murray In Social Media Post](https://deadline.com/2026/11/former-below-deck-star-camille-lamb-allegations-harassment-1237235052/)（Mon, 30 Nov 2026 03:44:32 +0000） · Deadline
-- [NHK’s Acclaimed Slice-Of-Life Series ‘Hirayasumi’ Goes To ARTE For French & German-Speaking Europe](https://deadline.com/2026/11/hirayasumi-arte-nhk-shogakukan-1237234197/)（Mon, 30 Nov 2026 03:00:00 +0000） · Deadline
-- [‘The Gilded Age’s Carrie Coon Breaks Down “Delicious” President’s Dinner Scenes Opposite Christine Baranski: “Bertha Took Her Eye Off The Ball”](https://deadline.com/2026/11/the-gilded-age-presidents-dinner-carrie-coon-interview-1237233799/)（Mon, 30 Nov 2026 03:00:00 +0000） · Deadline
-- [John Wayne’s Name May Be Removed From Orange County Airport; Actor’s Son Responds](https://deadline.com/2026/11/john-wayne-name-removed-from-airport-1237234999/)（Mon, 30 Nov 2026 01:04:32 +0000） · Deadline
-- [Judi Dench Looks Back On The Pressure Of Playing “M” In The James Bond Films](https://deadline.com/2026/11/judi-dench-the-first-female-m-james-bond-1237234979/)（Sun, 29 Nov 2026 23:26:05 +0000） · Deadline
-- [Carnie Wilson Pays Tribute to Beach Boys’ Mike Love, Her Cousin, Following His Death](https://www.hollywoodreporter.com/music/music-news/carnie-wilson-beach-boys-mike-love-tribute-death-1236764642/)（Mon, 30 Nov 2026 02:15:38 +0000） · The Hollywood Reporter
-- [‘The Rookie’ Star Eric Winter Calls Out “Disrespectful” Fans Who “Blur the Lines” Between Show and Real Life](https://www.hollywoodreporter.com/tv/tv-news/the-rookie-eric-winter-slams-fans-blur-the-lines-real-life-1236764601/)（Sun, 29 Nov 2026 21:26:10 +0000） · The Hollywood Reporter
+- [Willem Dafoe to Head Berlin Film Festival Jury](https://variety.com/2026/film/global/willem-dafoe-berlin-film-festival-jury-president-1236961744/)（Tue, 01 Dec 2026 11:10:00 +0000） · Variety
+- [This Exec Helped Spearhead the ‘WandaVision’ Trilogy. Now She’s Championing AI-Hybrid Projects at This New Startup (EXCLUSIVE)](https://variety.com/2026/digital/news/marvel-wandavision-producer-mary-livanos-joins-ai-absurd-1236961440/)（Tue, 01 Dec 2026 11:00:00 +0000） · Variety
+- [Netflix Fined by Italian Court Over Penis Joke About Michelangelo’s David in Michael Bay’s ‘6 Underground’](https://variety.com/2026/film/global/netflix-fined-italy-david-statue-penis-joke-6-underground-1236961703/)（Tue, 01 Dec 2026 10:02:05 +0000） · Variety
+- [Michael Palin Collects Rose d’Or Honor Weeks After Breaking His Ribs: ‘One of the Worst Injuries of My Life’](https://variety.com/2026/tv/global/michael-palin-rose-dor-award-worst-injuries-of-my-life-1236961472/)（Tue, 01 Dec 2026 09:45:15 +0000） · Variety
+- [Microdrama Gets an AI Script Doctor as Singapore’s Gengis AI Opens Writer’s Room Beta](https://variety.com/2026/global/markets-festivals/microdrama-ai-script-tool-yam-writers-room-beta-singapore-1236961707/)（Tue, 01 Dec 2026 08:19:35 +0000） · Variety
+- [Willem Dafoe Named As Jury President Of 2027 Berlin Film Festival](https://deadline.com/2026/12/willem-dafoe-jury-president-2027-berlin-berlinale-1237236738/)（Tue, 01 Dec 2026 11:13:25 +0000） · Deadline
+- [Megan G. Wells Teams With Finance & Strategy Veterans To Launch Unbranded](https://deadline.com/2026/12/megan-g-wells-finance-strategy-veterans-launch-unbranded-1237235264/)（Tue, 01 Dec 2026 11:00:00 +0000） · Deadline
+- [U.S. Studios Say Plans To Force Netflix Subscribers To Fund BBC Would “Fundamentally Alter” British TV](https://deadline.com/2026/12/us-studios-address-bbc-netflix-tax-plans-1237236746/)（Tue, 01 Dec 2026 10:38:03 +0000） · Deadline
+- [Jack Lowden Gives Funny Response To Interviewer’s Questions About James Bond Audition](https://deadline.com/2026/12/jack-lowden-james-bond-audition-question-funny-response-1237236766/)（Tue, 01 Dec 2026 10:08:26 +0000） · Deadline
+- [Channel 4 News Boss Says Network “Cares Deeply” About Abuse Survivors Amid Huw Edwards Doc Backlash: “This Is Not C4 On One Side & Victims On The Other”](https://deadline.com/2026/12/huw-edwards-doc-c4-news-boss-cares-deeply-abuse-victims-1237236745/)（Tue, 01 Dec 2026 09:54:46 +0000） · Deadline
+- [Bill Nighy to Receive Richard Harris Award at BIFAs](https://www.hollywoodreporter.com/movies/movie-news/bill-nighy-to-receive-richard-harris-award-2026-bifas-1236765566/)（Tue, 01 Dec 2026 10:00:00 +0000） · The Hollywood Reporter
+- [Creators Returning to Cannes Market](https://www.hollywoodreporter.com/movies/movie-news/cannes-market-creators-film-industry-1236764796/)（Tue, 01 Dec 2026 08:01:00 +0000） · The Hollywood Reporter
 
 ## 人工智能
-- [AI is straining America’s open records systems](https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/)（Wed, 25 Nov 2026 10:00:00 +0000） · MIT Technology Review
-- [A legendary philosopher isn’t buying Anthropic’s consciousness argument](https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/)（Mon, 23 Nov 2026 17:36:08 +0000） · MIT Technology Review
-- [The most misunderstood graph in AI just got a major update](https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/)（Fri, 20 Nov 2026 18:15:15 +0000） · MIT Technology Review
-- [The AI Hype Index: AI is everywhere](https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/)（Wed, 18 Nov 2026 14:42:44 +0000） · MIT Technology Review
-- [This smell startup says its AI nose is as good as a human’s](https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/)（Wed, 18 Nov 2026 10:20:30 +0000） · MIT Technology Review
-- [Jensen Huang scheduled to testify before Congress this week](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week)（2026-11-29T16:43:48-05:00） · The Verge AI
-- [Samsung is testing a feature that changes the angle of photos you’ve already taken](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera)（2026-11-28T13:54:58-05:00） · The Verge AI
-- [Android’s DIY widgets are a bit of vibe-coding fun](https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini)（2026-11-25T16:43:14-05:00） · The Verge AI
-- [42 state AGs are trying to stop Character.AI from selling users’ chats](https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats)（2026-11-26T04:54:40-05:00） · The Verge AI
-- [Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future](https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent)（2026-11-25T16:51:26-05:00） · The Verge AI
+- [Anthropic’s bombshell cryptography breakthrough is kind of fine, actually](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/)（Tue, 01 Dec 2026 10:25:16 +0000） · MIT Technology Review
+- [AI has helped crack the No. 1 problem in math. What now?](https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/)（Mon, 30 Nov 2026 18:19:07 +0000） · MIT Technology Review
+- [Here’s what you need to know about AI’s potential threat to encryption](https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/)（Mon, 30 Nov 2026 16:40:30 +0000） · MIT Technology Review
+- [Greater Zurich: A frontier lab for physical AI](https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/)（Mon, 30 Nov 2026 13:00:00 +0000） · MIT Technology Review
+- [AI learns from us. How can we learn from AI?](https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/)（Mon, 30 Nov 2026 10:00:00 +0000） · MIT Technology Review
+- [Anthropic says its AI hasn’t broken current encryption standards](https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world)（2026-11-30T19:27:32-05:00） · The Verge AI
+- [The College Board says SAT test taker data was breached with help from AI](https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach)（2026-11-30T15:32:52-05:00） · The Verge AI
+- [OpenAI countersues Apple for allegedly stealing trade secrets](https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit)（2026-11-30T14:14:07-05:00） · The Verge AI
+- [Apple’s improving Siri AI responses through licensing deals with several news publishers](https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc)（2026-11-30T10:15:41-05:00） · The Verge AI
+- [Anthropic’s CEO is still calling for someone to put the brakes on AI](https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown)（2026-11-30T15:34:30-05:00） · The Verge AI
 
 ## 商业财经
-- [Graduates from poor backgrounds earn thousands less over their careers, think tank says](https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss)（Mon, 30 Nov 2026 00:02:13 GMT） · BBC Business
-- [What's a tax code? And why you should check yours](https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss)（Mon, 30 Nov 2026 00:01:31 GMT） · BBC Business
-- [Harsh winter in Europe could drive energy prices 'even higher', agency boss warns](https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss)（Sun, 29 Nov 2026 08:54:20 GMT） · BBC Business
-- ['I don't know what I'd do without it': Why shoppers and staff fear losing Poundland](https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss)（Sat, 28 Nov 2026 01:12:28 GMT） · BBC Business
-- [Faisal Islam: Why Trump's new tariffs are less of a threat](https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss)（Thu, 26 Nov 2026 19:55:58 GMT） · BBC Business
+- [Nvidia's Huang faces national security questions from Congress over alleged China spy](https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss)（Tue, 01 Dec 2026 07:59:30 GMT） · BBC Business
+- [How Nvidia became a money-making machine worth trillions](https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss)（Tue, 01 Dec 2026 10:22:28 GMT） · BBC Business
+- [Thames Water's lenders submit last ditch rescue plan](https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss)（Tue, 01 Dec 2026 10:46:08 GMT） · BBC Business
+- [Anthropic says it has found theoretical weaknesses in encryption technology](https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss)（Tue, 01 Dec 2026 08:40:34 GMT） · BBC Business
+- [Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects](https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss)（Tue, 01 Dec 2026 10:42:32 GMT） · BBC Business
+- [Netflix taps seasoned WBD execs for new film label](https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html)（Mon, 30 Nov 2026 20:58:36 GMT） · CNBC Business
+- ['Hunger Games' feasts at lackluster Thanksgiving box office](https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html)（Sun, 29 Nov 2026 19:55:37 GMT） · CNBC Business
 - [Netflix's gaming strategy is maturing. Will it pay off?](https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html)（Sun, 29 Nov 2026 13:00:01 GMT） · CNBC Business
 - [Inflation has shoppers hunting for value. That bodes well for Black Friday](https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html)（Fri, 27 Nov 2026 22:00:57 GMT） · CNBC Business
 - [Microdrama apps chase profits as Hollywood moves into short-form, vertical video](https://www.cnbc.com/2026/11/26/micro-drama-apps-hollywood-vertical-video.html)（Thu, 26 Nov 2026 18:27:43 GMT） · CNBC Business
-- [Macy's postpones Thanksgiving Day Parade due to severe weather](https://www.cnbc.com/2026/11/25/macys-thanksgiving-day-parade-postponed.html)（Wed, 25 Nov 2026 22:26:56 GMT） · CNBC Business
-- [Secondhand shopping is going mainstream this holiday season as consumers seek value](https://www.cnbc.com/2026/11/25/secondhand-holiday-shopping-grows-as-shoppers-seek-value.html)（Wed, 25 Nov 2026 14:17:01 GMT） · CNBC Business
-- [Thames Water creditors to offer UK government ‘golden share’ in rescue proposal](https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal)（Sun, 29 Nov 2026 17:18:09 GMT） · The Guardian Business
-- [Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says](https://www.theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank)（Sun, 29 Nov 2026 13:16:20 GMT） · The Guardian Business
+- [British factories boosted by spending on AI and defence, survey shows - business live](https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates)（Tue, 01 Dec 2026 10:39:30 GMT） · The Guardian Business
+- [Struggling builder Crest Nicholson gets two more months to strike debt deal](https://www.theguardian.com/business/2026/dec/01/crest-nicholson-debt-deal-shares-banking-covenants)（Tue, 01 Dec 2026 10:39:02 GMT） · The Guardian Business
 
