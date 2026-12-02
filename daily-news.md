@@ -1,60 +1,60 @@
 # 今日世界新闻
 
-更新时间：2026年12月01日 19:23（北京时间）
+更新时间：2026年12月03日 01:57（北京时间）
 
 > 免费版：每天自动收集公开新闻源，只显示标题、来源、时间和原文链接，不使用付费 AI 服务。
 
 ## 世界时政
-- [North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing](https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss)（Tue, 01 Dec 2026 10:46:38 GMT） · BBC World
-- [Los Angeles braces for 'life-threatening' storms and flash floods](https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss)（Tue, 01 Dec 2026 11:19:10 GMT） · BBC World
-- [Nvidia's Huang faces national security questions from Congress over alleged China spy](https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss)（Tue, 01 Dec 2026 07:59:30 GMT） · BBC World
-- [US judge pauses planned firing squad execution of Fort Hood attacker](https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss)（Tue, 01 Dec 2026 09:58:55 GMT） · BBC World
-- [Anthropic says it has found potential flaws in encryption technology](https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss)（Tue, 01 Dec 2026 08:40:34 GMT） · BBC World
-- [France's Macron warns US President Trump not to interfere in election](https://www.dw.com/en/france-s-macron-warns-us-president-trump-not-to-interfere-in-election/a-80102781?maca=en-rss-en-world-4025-rdf)（2026-12-01T08:06:00Z） · DW World
-- [Chess: World championship challenger Sindarov wins back-to-back games, takes pole position versus Gukesh](https://www.dw.com/en/chess-world-championship-challenger-sindarov-wins-back-to-back-games-takes-pole-position-versus-gukesh/a-80100989?maca=en-rss-en-world-4025-rdf)（2026-11-30T18:29:00Z） · DW World
-- [Fact check: Old far-right videos falsely linked to Spain vote](https://www.dw.com/en/fact-check-old-far-right-videos-falsely-linked-to-spain-vote/a-80098821?maca=en-rss-en-world-4025-rdf)（2026-11-30T18:24:00Z） · DW World
-- [Will exiled Sheikh Hasina return to Bangladesh in December?](https://www.dw.com/en/will-exiled-sheikh-hasina-return-to-bangladesh-in-december/a-80098599?maca=en-rss-en-world-4025-rdf)（2026-11-30T15:17:00Z） · DW World
-- [France: Appeals court upholds Sarkozy's 5-year conspiracy jail term](https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-world-4025-rdf)（2026-11-30T15:07:00Z） · DW World
-- [Palestine weekly: Israel kills Gaza officials; settlers run amok](https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok?traffic_source=rss)（Tue, 01 Dec 2026 10:55:08 +0000） · Al Jazeera
-- [Uzbekistan’s Sindarov leads Gukesh 4-2 in World Chess Championship](https://www.aljazeera.com/sports/2026/12/1/uzbekistans-sindarov-leads-gukesh-4-2-in-world-chess-championship?traffic_source=rss)（Tue, 01 Dec 2026 10:22:49 +0000） · Al Jazeera
+- [Rubio warns Ukraine war risks spreading into other countries](https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss)（Wed, 02 Dec 2026 17:43:20 GMT） · BBC World
+- [German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says](https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss)（Wed, 02 Dec 2026 16:31:39 GMT） · BBC World
+- [South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town](https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss)（Wed, 02 Dec 2026 14:53:53 GMT） · BBC World
+- [US considering new Arctic strategy that would push allies to ramp up security spending](https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss)（Wed, 02 Dec 2026 10:18:44 GMT） · BBC World
+- [North Korea and China pledged closer ties in Kim's first state visit](https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss)（Wed, 02 Dec 2026 05:04:02 GMT） · BBC World
+- [How much influence does China have over Southeast Asia's billionaires?](https://www.dw.com/en/how-much-influence-does-china-have-over-southeast-asia-s-billionaires/a-80118019?maca=en-rss-en-world-4025-rdf)（2026-12-02T14:52:00Z） · DW World
+- [Will India's election map reform tilt the political playing field?](https://www.dw.com/en/will-india-s-election-map-reform-tilt-the-political-playing-field/a-80118942?maca=en-rss-en-world-4025-rdf)（2026-12-02T14:35:00Z） · DW World
+- [Japan's nuclear-powered submarine plans open divisive defense debate](https://www.dw.com/en/japan-s-nuclear-powered-submarine-plans-open-divisive-defense-debate/a-80116889?maca=en-rss-en-world-4025-rdf)（2026-12-02T13:07:00Z） · DW World
+- [International efforts intensify to revive stalled Libya talks](https://www.dw.com/en/international-efforts-intensify-to-revive-stalled-libya-talks/a-80108729?maca=en-rss-en-world-4025-rdf)（2026-12-02T10:55:00Z） · DW World
+- [Azerbaijan between Ukraine and Russia: a risky balancing act?](https://www.dw.com/en/azerbaijan-between-ukraine-and-russia-a-risky-balancing-act/a-80106056?maca=en-rss-en-world-4025-rdf)（2026-12-02T08:23:00Z） · DW World
+- [Will condemnation of Israeli settler attacks change anything?](https://www.aljazeera.com/video/inside-story/2026/12/2/will-condemnation-of-israeli-settler-attacks-change-anything-2?traffic_source=rss)（Wed, 02 Dec 2026 17:41:56 +0000） · Al Jazeera
+- [US carmaker Ford recalls nearly 800,000 SUVs over carbon monoxide risk](https://www.aljazeera.com/news/2026/12/2/us-carmaker-ford-recalls-nearly-800000-suvs-over-carbon-monoxide-risk?traffic_source=rss)（Wed, 02 Dec 2026 17:38:01 +0000） · Al Jazeera
 
 ## 影视娱乐
-- [Willem Dafoe to Head Berlin Film Festival Jury](https://variety.com/2026/film/global/willem-dafoe-berlin-film-festival-jury-president-1236961744/)（Tue, 01 Dec 2026 11:10:00 +0000） · Variety
-- [This Exec Helped Spearhead the ‘WandaVision’ Trilogy. Now She’s Championing AI-Hybrid Projects at This New Startup (EXCLUSIVE)](https://variety.com/2026/digital/news/marvel-wandavision-producer-mary-livanos-joins-ai-absurd-1236961440/)（Tue, 01 Dec 2026 11:00:00 +0000） · Variety
-- [Netflix Fined by Italian Court Over Penis Joke About Michelangelo’s David in Michael Bay’s ‘6 Underground’](https://variety.com/2026/film/global/netflix-fined-italy-david-statue-penis-joke-6-underground-1236961703/)（Tue, 01 Dec 2026 10:02:05 +0000） · Variety
-- [Michael Palin Collects Rose d’Or Honor Weeks After Breaking His Ribs: ‘One of the Worst Injuries of My Life’](https://variety.com/2026/tv/global/michael-palin-rose-dor-award-worst-injuries-of-my-life-1236961472/)（Tue, 01 Dec 2026 09:45:15 +0000） · Variety
-- [Microdrama Gets an AI Script Doctor as Singapore’s Gengis AI Opens Writer’s Room Beta](https://variety.com/2026/global/markets-festivals/microdrama-ai-script-tool-yam-writers-room-beta-singapore-1236961707/)（Tue, 01 Dec 2026 08:19:35 +0000） · Variety
-- [Willem Dafoe Named As Jury President Of 2027 Berlin Film Festival](https://deadline.com/2026/12/willem-dafoe-jury-president-2027-berlin-berlinale-1237236738/)（Tue, 01 Dec 2026 11:13:25 +0000） · Deadline
-- [Megan G. Wells Teams With Finance & Strategy Veterans To Launch Unbranded](https://deadline.com/2026/12/megan-g-wells-finance-strategy-veterans-launch-unbranded-1237235264/)（Tue, 01 Dec 2026 11:00:00 +0000） · Deadline
-- [U.S. Studios Say Plans To Force Netflix Subscribers To Fund BBC Would “Fundamentally Alter” British TV](https://deadline.com/2026/12/us-studios-address-bbc-netflix-tax-plans-1237236746/)（Tue, 01 Dec 2026 10:38:03 +0000） · Deadline
-- [Jack Lowden Gives Funny Response To Interviewer’s Questions About James Bond Audition](https://deadline.com/2026/12/jack-lowden-james-bond-audition-question-funny-response-1237236766/)（Tue, 01 Dec 2026 10:08:26 +0000） · Deadline
-- [Channel 4 News Boss Says Network “Cares Deeply” About Abuse Survivors Amid Huw Edwards Doc Backlash: “This Is Not C4 On One Side & Victims On The Other”](https://deadline.com/2026/12/huw-edwards-doc-c4-news-boss-cares-deeply-abuse-victims-1237236745/)（Tue, 01 Dec 2026 09:54:46 +0000） · Deadline
-- [Bill Nighy to Receive Richard Harris Award at BIFAs](https://www.hollywoodreporter.com/movies/movie-news/bill-nighy-to-receive-richard-harris-award-2026-bifas-1236765566/)（Tue, 01 Dec 2026 10:00:00 +0000） · The Hollywood Reporter
-- [Creators Returning to Cannes Market](https://www.hollywoodreporter.com/movies/movie-news/cannes-market-creators-film-industry-1236764796/)（Tue, 01 Dec 2026 08:01:00 +0000） · The Hollywood Reporter
+- [Sherry Alberoni, Original Mickey Mouse Club Mouseketeer, Dies at 80](https://variety.com/2026/tv/people-news/sherry-alberoni-dead-mouseketeer-1236963323/)（Wed, 02 Dec 2026 17:56:01 +0000） · Variety
+- [Lego Unveils 1,837-Piece ‘Dune’ Sandworm Set With Timothée Chalamet Minifigure](https://variety.com/2026/shopping/news/dune-sandworm-lego-set-buy-online-1236963308/)（Wed, 02 Dec 2026 17:34:51 +0000） · Variety
+- [‘Hunting Wives’ Season 3 Casts Felicity Huffman](https://variety.com/2026/tv/news/hunting-wives-season-3-cast-felicity-huffman-1236963230/)（Wed, 02 Dec 2026 17:30:00 +0000） · Variety
+- [French Crime Caper ‘Too Many Beasts’ Takes Top Prize at Torino Film Festival](https://variety.com/2026/film/global/too-many-beasts-torino-film-festival-1236963244/)（Wed, 02 Dec 2026 17:24:01 +0000） · Variety
+- [Controversial BBC ‘Netflix Tax’ Faces Growing Backlash as Petition Hits 1 Million Signatures](https://variety.com/2026/tv/global/bbc-netflix-tax-petition-1236963024/)（Wed, 02 Dec 2026 17:17:55 +0000） · Variety
+- [Joe Rogan Says He Doesn’t Want To Talk Politics On His Podcast Anymore: “It’s A Dirty Business”](https://deadline.com/2026/12/joe-rogan-politics-podcast-dirty-business-1237238592/)（Wed, 02 Dec 2026 17:55:10 +0000） · Deadline
+- [A Million Brits Sign Petition Railing Against Plans To Force Netflix Subscribers To Fund BBC](https://deadline.com/2026/12/million-brit-petition-netflix-tax-bbc-1237238584/)（Wed, 02 Dec 2026 17:38:06 +0000） · Deadline
+- [France’s 2026 Box Office Overtakes 2025 With One Month To Go Helped By ‘The Odyssey’ & Local Hit ‘Marsupilami’](https://deadline.com/2026/12/france-2026-box-office-overtakes-2025-odyssey-1237238552/)（Wed, 02 Dec 2026 17:34:11 +0000） · Deadline
+- [‘The Hunting Wives’ Season 3 Casts Felicity Huffman](https://deadline.com/2026/12/the-hunting-wives-season-3-felicity-huffman-cast-1237238341/)（Wed, 02 Dec 2026 17:30:00 +0000） · Deadline
+- [‘Dune’ Scribe Eric Roth Adapting Acclaimed Korean Author Kim Bo-Young’s Sci-Fi Story ‘I’m Waiting For You’ For Wiip & Anthology Studios](https://deadline.com/2026/12/eric-roth-korean-sci-fi-story-im-waiting-for-you-film-1237238224/)（Wed, 02 Dec 2026 17:30:00 +0000） · Deadline
+- [Twitch CEO Dan Clancy to Exit Livestream Platform](https://www.hollywoodreporter.com/business/digital/twitch-ceo-dan-clancy-out-livestream-platform-1236767561/)（Wed, 02 Dec 2026 17:43:56 +0000） · The Hollywood Reporter
+- [Felicity Huffman Joins ‘The Hunting Wives’ in Season 3 Guest Role](https://www.hollywoodreporter.com/tv/tv-news/the-hunting-wives-season-3-felicity-huffman-1236767470/)（Wed, 02 Dec 2026 17:30:00 +0000） · The Hollywood Reporter
 
 ## 人工智能
+- [Building the next cognitive network](https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/)（Tue, 01 Dec 2026 15:00:00 +0000） · MIT Technology Review
+- [Securing the enterprise with AI detection and response](https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/)（Tue, 01 Dec 2026 13:00:00 +0000） · MIT Technology Review
+- [Raising the stakes for enterprise networks with AI modernization](https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/)（Tue, 01 Dec 2026 12:00:00 +0000） · MIT Technology Review
 - [Anthropic’s bombshell cryptography breakthrough is kind of fine, actually](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/)（Tue, 01 Dec 2026 10:25:16 +0000） · MIT Technology Review
 - [AI has helped crack the No. 1 problem in math. What now?](https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/)（Mon, 30 Nov 2026 18:19:07 +0000） · MIT Technology Review
-- [Here’s what you need to know about AI’s potential threat to encryption](https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/)（Mon, 30 Nov 2026 16:40:30 +0000） · MIT Technology Review
-- [Greater Zurich: A frontier lab for physical AI](https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/)（Mon, 30 Nov 2026 13:00:00 +0000） · MIT Technology Review
-- [AI learns from us. How can we learn from AI?](https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/)（Mon, 30 Nov 2026 10:00:00 +0000） · MIT Technology Review
-- [Anthropic says its AI hasn’t broken current encryption standards](https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world)（2026-11-30T19:27:32-05:00） · The Verge AI
-- [The College Board says SAT test taker data was breached with help from AI](https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach)（2026-11-30T15:32:52-05:00） · The Verge AI
-- [OpenAI countersues Apple for allegedly stealing trade secrets](https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit)（2026-11-30T14:14:07-05:00） · The Verge AI
-- [Apple’s improving Siri AI responses through licensing deals with several news publishers](https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc)（2026-11-30T10:15:41-05:00） · The Verge AI
-- [Anthropic’s CEO is still calling for someone to put the brakes on AI](https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown)（2026-11-30T15:34:30-05:00） · The Verge AI
+- [Instagram bans ‘unlabeled realistic AI content’ from recommendations](https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked)（2026-12-02T10:55:09-05:00） · The Verge AI
+- [OpenAI just dropped the cost of Dots by $80 a month](https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign)（2026-12-02T09:21:16-05:00） · The Verge AI
+- [Google makes it easier to find your favorite websites in Search, Discover, and AI Mode](https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries)（2026-12-02T07:27:57-05:00） · The Verge AI
+- [Will Congress hunt Jensen Huang for sport?](https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics)（2026-12-02T09:58:09-05:00） · The Verge AI
+- [Google will allow you to opt out of AI training without losing your search history](https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history)（2026-12-01T17:16:34-05:00） · The Verge AI
 
 ## 商业财经
-- [Nvidia's Huang faces national security questions from Congress over alleged China spy](https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss)（Tue, 01 Dec 2026 07:59:30 GMT） · BBC Business
-- [How Nvidia became a money-making machine worth trillions](https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss)（Tue, 01 Dec 2026 10:22:28 GMT） · BBC Business
-- [Thames Water's lenders submit last ditch rescue plan](https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss)（Tue, 01 Dec 2026 10:46:08 GMT） · BBC Business
-- [Anthropic says it has found theoretical weaknesses in encryption technology](https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss)（Tue, 01 Dec 2026 08:40:34 GMT） · BBC Business
-- [Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects](https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss)（Tue, 01 Dec 2026 10:42:32 GMT） · BBC Business
+- [Decision on Rosebank oil field likely to be pushed into next year](https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss)（Wed, 02 Dec 2026 17:11:36 GMT） · BBC Business
+- [Open second bank account in case of cyber shutdown, Britons told](https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss)（Wed, 02 Dec 2026 14:48:03 GMT） · BBC Business
+- [Where will Warren Buffett's billions go?](https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss)（Wed, 02 Dec 2026 13:11:25 GMT） · BBC Business
+- [Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96](https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss)（Wed, 02 Dec 2026 09:37:40 GMT） · BBC Business
+- [Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away](https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss)（Wed, 02 Dec 2026 00:09:36 GMT） · BBC Business
+- [Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet](https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html)（Wed, 02 Dec 2026 06:00:01 GMT） · CNBC Business
+- [Black Friday and Cyber Monday spending stays strong despite inflation](https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html)（Tue, 01 Dec 2026 18:16:10 GMT） · CNBC Business
+- [Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner](https://www.cnbc.com/2026/12/01/sara-brenner-acting-fda-commissioner-rkf-jr.html)（Tue, 01 Dec 2026 16:30:18 GMT） · CNBC Business
+- [Ford to end vehicle production in Germany, take up to $2.2 billion in charges](https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html)（Tue, 01 Dec 2026 15:07:46 GMT） · CNBC Business
 - [Netflix taps seasoned WBD execs for new film label](https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html)（Mon, 30 Nov 2026 20:58:36 GMT） · CNBC Business
-- ['Hunger Games' feasts at lackluster Thanksgiving box office](https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html)（Sun, 29 Nov 2026 19:55:37 GMT） · CNBC Business
-- [Netflix's gaming strategy is maturing. Will it pay off?](https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html)（Sun, 29 Nov 2026 13:00:01 GMT） · CNBC Business
-- [Inflation has shoppers hunting for value. That bodes well for Black Friday](https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html)（Fri, 27 Nov 2026 22:00:57 GMT） · CNBC Business
-- [Microdrama apps chase profits as Hollywood moves into short-form, vertical video](https://www.cnbc.com/2026/11/26/micro-drama-apps-hollywood-vertical-video.html)（Thu, 26 Nov 2026 18:27:43 GMT） · CNBC Business
-- [British factories boosted by spending on AI and defence, survey shows - business live](https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates)（Tue, 01 Dec 2026 10:39:30 GMT） · The Guardian Business
-- [Struggling builder Crest Nicholson gets two more months to strike debt deal](https://www.theguardian.com/business/2026/dec/01/crest-nicholson-debt-deal-shares-banking-covenants)（Tue, 01 Dec 2026 10:39:02 GMT） · The Guardian Business
+- [Warren Buffett, famed investor and philanthropist, dies aged 96](https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies)（Wed, 02 Dec 2026 00:06:02 GMT） · The Guardian Business
+- [Rosebank oilfield decision looks likely to be postponed until 2027](https://www.theguardian.com/politics/2026/dec/02/rosebank-oilfield-decision-likely-postponed-2027)（Wed, 02 Dec 2026 17:33:54 GMT） · The Guardian Business
 
