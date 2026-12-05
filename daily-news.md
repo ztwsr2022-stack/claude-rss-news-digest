@@ -1,36 +1,36 @@
 # 今日世界新闻
 
-更新时间：2026年12月04日 19:22（北京时间）
+更新时间：2026年12月05日 11:59（北京时间）
 
 > 免费版：每天自动收集公开新闻源，只显示标题、来源、时间和原文链接，不使用付费 AI 服务。
 
 ## 世界时政
-- [Five dead in serious incident at Russian nuclear centre, officials say](https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss)（Fri, 04 Dec 2026 09:21:24 GMT） · BBC World
-- [Jensen Huang says AI chips were smuggled into China in bruising Senate hearing](https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss)（Fri, 04 Dec 2026 07:16:32 GMT） · BBC World
-- [Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder](https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss)（Fri, 04 Dec 2026 04:38:48 GMT） · BBC World
-- [BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate](https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss)（Fri, 04 Dec 2026 11:09:58 GMT） · BBC World
-- [Exiled opposition leader Edmundo González returns to Venezuela](https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss)（Fri, 04 Dec 2026 04:22:31 GMT） · BBC World
-- [Faced with overcrowded prisons, Europe is releasing inmates early](https://www.dw.com/en/faced-with-overcrowded-prisons-europe-is-releasing-inmates-early/a-80108393?maca=en-rss-en-world-4025-rdf)（2026-12-04T09:09:00Z） · DW World
-- [New hope in DRC after introduction of trial Ebola vaccine](https://www.dw.com/en/new-hope-in-drc-after-introduction-of-trial-ebola-vaccine/a-80128409?maca=en-rss-en-world-4025-rdf)（2026-12-04T08:21:00Z） · DW World
-- [Will UAE diplomat, accused of denying war crimes, be UN's next boss?](https://www.dw.com/en/will-uae-diplomat-accused-of-denying-war-crimes-be-un-s-next-boss/a-80133156?maca=en-rss-en-world-4025-rdf)（2026-12-04T07:40:00Z） · DW World
-- [What's behind Israel's warning about chemical weapons in Iran?](https://www.dw.com/en/what-s-behind-israel-s-warning-about-chemical-weapons-in-iran/a-80130691?maca=en-rss-en-world-4025-rdf)（2026-12-03T15:26:00Z） · DW World
-- [Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain](https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-world-4025-rdf)（2026-12-03T14:57:00Z） · DW World
-- [Iraq’s prime minister has authority, but he is still searching for control](https://www.aljazeera.com/opinions/2026/12/4/iraqs-prime-minister-has-authority-but-he-is-still-searching-for-control?traffic_source=rss)（Fri, 04 Dec 2026 10:25:22 +0000） · Al Jazeera
-- [UK, France ambassadors summoned by Russia after ‘fake’ call: What we know](https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss)（Fri, 04 Dec 2026 10:24:28 +0000） · Al Jazeera
+- [Five killed in explosion at Russian nuclear centre, officials say](https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss)（Fri, 04 Dec 2026 18:19:52 GMT） · BBC World
+- [Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress](https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss)（Sat, 05 Dec 2026 02:34:15 GMT） · BBC World
+- [Ex-Trump adviser John Bolton jailed for mishandling classified material](https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss)（Sat, 05 Dec 2026 03:48:08 GMT） · BBC World
+- [She spent millions on her ex-husband and his family - then they brutally killed her](https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss)（Fri, 04 Dec 2026 19:02:19 GMT） · BBC World
+- [Russia's claims of Burnham-Macron call 'a new low', say UK and France](https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss)（Fri, 04 Dec 2026 18:34:47 GMT） · BBC World
+- [US F-16 fighter jet goes down near Strait of Hormuz](https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-world-4025-rdf)（2026-12-05T00:33:00Z） · DW World
+- [Russia: What really happened at the nuclear research center blast?](https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-world-4025-rdf)（2026-12-04T23:59:00Z） · DW World
+- [Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up](https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-world-4025-rdf)（2026-12-04T20:03:00Z） · DW World
+- [Crete: Protests as more and more refugees arrive from Libya](https://www.dw.com/en/crete-protests-as-more-and-more-refugees-arrive-from-libya/a-80144661?maca=en-rss-en-world-4025-rdf)（2026-12-04T18:33:00Z） · DW World
+- [Protests, clashes in Lebanon as Hezbollah calls 'day of rage'](https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708?maca=en-rss-en-world-4025-rdf)（2026-12-04T17:30:00Z） · DW World
+- [Nvidia CEO accused of ‘willful blindness’ after transcript released](https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss)（Sat, 05 Dec 2026 03:48:59 +0000） · Al Jazeera
+- [Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine](https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss)（Sat, 05 Dec 2026 03:10:28 +0000） · Al Jazeera
 
 ## 影视娱乐
-- [‘Eternal Return’ Review: Naomi Scott and Kit Harington’s Chemistry Elevates an Endearing if Over-Plotted Romantasy](https://variety.com/2026/film/reviews/eternal-return-review-1236965257/)（Fri, 04 Dec 2026 11:04:05 +0000） · Variety
-- [Lana Del Rey Drops First Holiday Song ‘Calico Christmas’](https://variety.com/2026/music/news/lana-del-rey-holiday-song-calico-christmas-1236965492/)（Fri, 04 Dec 2026 09:54:32 +0000） · Variety
-- [Trump Administration ‘Concerned’ by ‘Netflix Tax’ Proposals in U.K.](https://variety.com/2026/tv/global/netflix-tax-uk-bbc-concerning-state-department-1236965501/)（Fri, 04 Dec 2026 09:47:59 +0000） · Variety
-- [Russell Brand Appeals Rape and Sexual Assault Convictions](https://variety.com/2026/film/global/russell-brand-appeal-rape-sexual-assault-convictions-1236965491/)（Fri, 04 Dec 2026 09:21:28 +0000） · Variety
-- [Cuba Gooding Jr.’s Space Thriller ‘Quantum Supremacy’ Lands at Hong Kong’s Cappu Films (EXCLUSIVE)](https://variety.com/2026/film/news/cuba-gooding-jr-space-thriller-quantum-supremacy-cappu-sales-1236963080/)（Fri, 04 Dec 2026 06:00:00 +0000） · Variety
-- [Chris Hemsworth Dodges Gatecrasher Who Attempts To Rush Him During Television Interview At ‘Doomsday’ Red Carpet Event](https://deadline.com/2026/12/chris-hemsworth-doomsday-avengers-gatecrasher-1237240539/)（Fri, 04 Dec 2026 11:15:24 +0000） · Deadline
-- [Former Warner Bros. UK Production Chief Kevin Trehy Joins In Plain Sight Group As Partner & CEO](https://deadline.com/2026/12/kevin-trehy-in-plain-sight-group-partner-ceo-1237240519/)（Fri, 04 Dec 2026 09:39:45 +0000） · Deadline
-- [Tom Cullen & Christopher Eccleston Lead BBC Crime Drama Series ‘Furnace Town’ With Gareth Evans Directing](https://deadline.com/2026/12/tom-cullen-christopher-eccleston-bbc-drama-furnace-town-1237240130/)（Fri, 04 Dec 2026 09:00:00 +0000） · Deadline
-- [‘EXcape Island’: Banijay’s Latest Format Tasks Reunited Reality Exes To Escape A Tropical Paradise](https://deadline.com/2026/12/excape-island-banijay-format-acquisition-1237239373/)（Fri, 04 Dec 2026 08:30:00 +0000） · Deadline
-- [Trump Administration “Concerned” By UK Plan To Force Netflix Subscribers To Fund BBC](https://deadline.com/2026/12/trump-concerned-uk-force-netflix-subscribers-fund-bbc-1237240500/)（Fri, 04 Dec 2026 08:09:02 +0000） · Deadline
-- [Russell Brand Lodges Appeal Over Rape and Sexual Assault Convictions](https://www.hollywoodreporter.com/news/general-news/russell-brand-appeal-rape-and-sexual-assault-prison-1236769400/)（Fri, 04 Dec 2026 09:14:58 +0000） · The Hollywood Reporter
-- [MS NOW Reaches Agreement With Writers Guild East](https://www.hollywoodreporter.com/business/business-news/ms-now-agreement-writers-guild-east-1236769343/)（Fri, 04 Dec 2026 05:22:29 +0000） · The Hollywood Reporter
+- [Billie Holiday Gets Trump Pardon for 1940s Drug Case](https://variety.com/2026/music/news/billie-holiday-trump-pardon-drug-case-1236966361/)（Sat, 05 Dec 2026 01:19:47 +0000） · Variety
+- [Phoebe Bridgers on Her ‘Primetime’ Acting Debut, and Rocking Her Original Theme Song ‘On Video’ on Tour: ‘Seeing Boyfriends or Fathers Who Got Dragged Along Headbang Is a Blast’](https://variety.com/2026/music/news/phoebe-bridgers-primetime-song-on-video-film-acting-debut-1236966342/)（Sat, 05 Dec 2026 00:54:59 +0000） · Variety
+- [Sanfic Standout ‘Hot Springs’ Boarded by Amore Cine, Behind Berlin Winner ‘The Message’ (EXCLUSIVE)](https://variety.com/2026/film/global/sanfic-standout-hot-springs-gema-films-amore-cine-1236966371/)（Sat, 05 Dec 2026 00:30:16 +0000） · Variety
+- [‘Toy Story 5’ Director Andrew Stanton on Returning to the Franchise, Exploring Jessie’s Arc, and Landing Taylor Swift](https://variety.com/2026/artisans/news/toy-story-5-andrew-stanton-jessie-arc-taylor-swift-1236966281/)（Fri, 04 Dec 2026 23:25:00 +0000） · Variety
+- [‘Spider-Man: Beyond the Spider-Verse’ Duo Phil Lord and Chris Miller Tease Old and New Variants as Eye-Popping First Footage Drops Online](https://variety.com/2026/film/news/spider-man-beyond-the-spider-verse-phil-lord-chris-miller-1236962558/)（Fri, 04 Dec 2026 23:12:11 +0000） · Variety
+- [Wilson Cruz Questions If He’s On “Forced Retirement” After “Five Years Without Substantial Work,” AI “Nipping At Those Heels”](https://deadline.com/2026/12/wilson-cruz-forced-retirement-five-years-no-substantial-work-1237241405/)（Sat, 05 Dec 2026 02:36:26 +0000） · Deadline
+- [Billy Ray Cyrus & Jason Earles To Headline Music-Themed Sitcom ‘Clyde’, Reuniting With ‘Hannah Montana’ Co-Creator Barry O’Brien](https://deadline.com/2026/12/billy-ray-cyrus-jason-earles-clyde-hannah-montana-creator-1237241285/)（Sat, 05 Dec 2026 01:18:55 +0000） · Deadline
+- [‘Sunrise On The Reaping’ Harvesting No. 1 With $21M; ‘Violent Night 2’ $13M+ WW Opening – Box Office Update](https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/)（Sat, 05 Dec 2026 00:35:00 +0000） · Deadline
+- [‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up](https://deadline.com/2026/12/spider-man-beyond-the-spider-verse-trailer-preview-phil-lord-chris-miller-1237241279/)（Sat, 05 Dec 2026 00:33:30 +0000） · Deadline
+- [‘Avengers: Doomsday’ To Pay Tribute To Chadwick Boseman, ‘Black Panther’s Letitia Wright Says](https://deadline.com/2026/12/avengers-doomsday-tribute-chadwick-boseman-letitia-wright-1237241260/)（Sat, 05 Dec 2026 00:00:52 +0000） · Deadline
+- [With ‘The Body,’ Shirley Chen Finds Vulnerability and Heart: “I’m Really Searching for That Feeling of Honesty”](https://www.hollywoodreporter.com/tv/tv-features/the-body-shirley-chen-interview-1236766306/)（Fri, 04 Dec 2026 23:40:36 +0000） · The Hollywood Reporter
+- [‘Marshals’ Boss Unpacks Kayce Dutton’s Fears, Romance Heading Into Midseason Finale: “We Need to Earn It”](https://www.hollywoodreporter.com/tv/tv-features/marshals-season-2-kayce-dutton-romance-showrunner-interview-1236769884/)（Fri, 04 Dec 2026 23:21:30 +0000） · The Hollywood Reporter
 
 ## 人工智能
 - [Rethinking governance for AI at scale](https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/)（Thu, 03 Dec 2026 14:00:00 +0000） · MIT Technology Review
@@ -38,23 +38,23 @@
 - [Building the next cognitive network](https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/)（Tue, 01 Dec 2026 15:00:00 +0000） · MIT Technology Review
 - [Securing the enterprise with AI detection and response](https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/)（Tue, 01 Dec 2026 13:00:00 +0000） · MIT Technology Review
 - [Raising the stakes for enterprise networks with AI modernization](https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/)（Tue, 01 Dec 2026 12:00:00 +0000） · MIT Technology Review
-- [Silicon Valley, is this your king?](https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress)（2026-12-03T18:34:16-05:00） · The Verge AI
-- [Rumors of the encryption AI apocalypse keep coming](https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors)（2026-12-03T18:24:01-05:00） · The Verge AI
-- [OpenAI slapped with a human rights complaint over its climate pollution](https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate)（2026-12-03T15:22:46-05:00） · The Verge AI
-- [Google has a new game-making tool for ‘co-creation’ with AI](https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming)（2026-12-03T16:08:06-05:00） · The Verge AI
-- [My AI shopping agent failed me on Black Friday](https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test)（2026-12-03T12:50:09-05:00） · The Verge AI
+- [Trump is flip-flopping on Jensen Huang — or is he?](https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth)（2026-12-04T13:45:03-05:00） · The Verge AI
+- [DoorDash systems were hacked using ‘automated AI tools’](https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach)（2026-12-04T12:11:26-05:00） · The Verge AI
+- [AI video can now reframe reality, making it harder than ever to tell what’s real](https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat)（2026-12-04T08:20:48-05:00） · The Verge AI
+- [Silicon Valley, is this your king?](https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress)（2026-12-04T14:15:02-05:00） · The Verge AI
+- [Rumors of the encryption AI apocalypse keep coming](https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors)（2026-12-04T17:09:09-05:00） · The Verge AI
 
 ## 商业财经
-- [OECD upgrades UK growth outlook but says inflation risks remain](https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss)（Fri, 04 Dec 2026 10:51:22 GMT） · BBC Business
-- [The biggest revelations of Jensen Huang's week in Washington](https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss)（Thu, 03 Dec 2026 22:51:27 GMT） · BBC Business
-- [Bitcoin hits two-year low over AI encryption fears](https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss)（Fri, 04 Dec 2026 10:09:32 GMT） · BBC Business
-- [Jensen Huang says AI chips were smuggled into China in bruising Senate hearing](https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss)（Fri, 04 Dec 2026 07:16:32 GMT） · BBC Business
-- [From spending limits to wacky gifts: What makes a good Secret Santa present?](https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss)（Fri, 04 Dec 2026 00:09:49 GMT） · BBC Business
+- [Nvidia shares tumble and US markets slide on ongoing AI concerns](https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss)（Fri, 04 Dec 2026 21:14:42 GMT） · BBC Business
+- [Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress](https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss)（Sat, 05 Dec 2026 02:34:15 GMT） · BBC Business
+- [Surprise 6,000 fall in US jobs in November ahead of Fed rate decision](https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss)（Fri, 04 Dec 2026 14:59:42 GMT） · BBC Business
+- [Wall Street to launch all-night share trading](https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss)（Fri, 04 Dec 2026 13:26:00 GMT） · BBC Business
+- [OECD upgrades UK growth outlook but says inflation risks remain](https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss)（Fri, 04 Dec 2026 12:17:21 GMT） · BBC Business
+- [Potential government shutdown could derail holiday travel](https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html)（Fri, 04 Dec 2026 19:44:58 GMT） · CNBC Business
 - [Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan](https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html)（Fri, 04 Dec 2026 02:13:48 GMT） · CNBC Business
 - [YouTube to pay $415 million to air the Oscars in a multiyear deal](https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html)（Thu, 03 Dec 2026 23:08:47 GMT） · CNBC Business
 - [Toyota expects record RAV4 U.S. sales in 2027 after tough transition year](https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html)（Thu, 03 Dec 2026 17:12:30 GMT） · CNBC Business
 - [Victoria’s Secret to wind down operations of Adore Me brand](https://www.cnbc.com/2026/12/03/victorias-secret-adore-me-wind-down.html)（Thu, 03 Dec 2026 16:03:07 GMT） · CNBC Business
-- [Trump administration proposes first definition for ultraprocessed foods, new school lunch rules](https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html)（Thu, 03 Dec 2026 16:24:42 GMT） · CNBC Business
-- [UK’s FTSE 100 share index hits record high as AI fears hit tech stocks – business live](https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates)（Fri, 04 Dec 2026 11:09:45 GMT） · The Guardian Business
-- [World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns](https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd)（Fri, 04 Dec 2026 10:00:42 GMT） · The Guardian Business
+- [London’s FTSE 100 breaks through 11,000-point barrier for first time](https://www.theguardian.com/business/2026/dec/04/london-ftse-100-breaks-11000-point-barrier-first-time)（Fri, 04 Dec 2026 11:19:09 GMT） · The Guardian Business
+- [Trump champions tech CEOs a day after Jensen Huang’s crushing Senate grilling](https://www.theguardian.com/us-news/2026/dec/04/trump-jensen-huang-tech-ceos)（Fri, 04 Dec 2026 23:51:28 GMT） · The Guardian Business
 
