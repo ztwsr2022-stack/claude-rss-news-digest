@@ -1,36 +1,36 @@
 # 今日世界新闻
 
-更新时间：2026年12月05日 11:59（北京时间）
+更新时间：2026年12月06日 11:38（北京时间）
 
 > 免费版：每天自动收集公开新闻源，只显示标题、来源、时间和原文链接，不使用付费 AI 服务。
 
 ## 世界时政
-- [Five killed in explosion at Russian nuclear centre, officials say](https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss)（Fri, 04 Dec 2026 18:19:52 GMT） · BBC World
-- [Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress](https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss)（Sat, 05 Dec 2026 02:34:15 GMT） · BBC World
-- [Ex-Trump adviser John Bolton jailed for mishandling classified material](https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss)（Sat, 05 Dec 2026 03:48:08 GMT） · BBC World
-- [She spent millions on her ex-husband and his family - then they brutally killed her](https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss)（Fri, 04 Dec 2026 19:02:19 GMT） · BBC World
-- [Russia's claims of Burnham-Macron call 'a new low', say UK and France](https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss)（Fri, 04 Dec 2026 18:34:47 GMT） · BBC World
-- [US F-16 fighter jet goes down near Strait of Hormuz](https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-world-4025-rdf)（2026-12-05T00:33:00Z） · DW World
-- [Russia: What really happened at the nuclear research center blast?](https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-world-4025-rdf)（2026-12-04T23:59:00Z） · DW World
-- [Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up](https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-world-4025-rdf)（2026-12-04T20:03:00Z） · DW World
-- [Crete: Protests as more and more refugees arrive from Libya](https://www.dw.com/en/crete-protests-as-more-and-more-refugees-arrive-from-libya/a-80144661?maca=en-rss-en-world-4025-rdf)（2026-12-04T18:33:00Z） · DW World
-- [Protests, clashes in Lebanon as Hezbollah calls 'day of rage'](https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708?maca=en-rss-en-world-4025-rdf)（2026-12-04T17:30:00Z） · DW World
-- [Nvidia CEO accused of ‘willful blindness’ after transcript released](https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss)（Sat, 05 Dec 2026 03:48:59 +0000） · Al Jazeera
-- [Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine](https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss)（Sat, 05 Dec 2026 03:10:28 +0000） · Al Jazeera
+- [US military executes Fort Hood attacker by firing squad](https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss)（Sat, 05 Dec 2026 21:48:29 GMT） · BBC World
+- [Three foreigners among eight killed in militant attack on Pakistan mine](https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss)（Sun, 06 Dec 2026 03:21:21 GMT） · BBC World
+- [From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?](https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss)（Sat, 05 Dec 2026 10:04:08 GMT） · BBC World
+- [Luigi Mangione's lawyers ask for 25-year maximum prison sentence](https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss)（Sat, 05 Dec 2026 20:46:13 GMT） · BBC World
+- [Pilot rescued after US fighter jet downed in Strait of Hormuz](https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss)（Sat, 05 Dec 2026 19:04:15 GMT） · BBC World
+- [Pakistan: 3 foreign nationals among 8 killed in mine attack](https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf)（2026-12-05T20:01:00Z） · DW World
+- [Armenia's draft equality law leaves queer citizens skeptical](https://www.dw.com/en/armenia-s-draft-equality-law-leaves-queer-citizens-skeptical/a-80135231?maca=en-rss-en-world-4025-rdf)（2026-12-05T14:44:00Z） · DW World
+- ['Act now' on AI weapons threat, warns UK spy chief](https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-world-4025-rdf)（2026-12-05T13:45:00Z） · DW World
+- [Barrow seeking third term in Gambia's presidential election](https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf)（2026-12-05T10:56:00Z） · DW World
+- [US: Trump appoints UN ambassador Mike Waltz as press secretary](https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-rdf)（2026-12-05T06:25:00Z） · DW World
+- [Hegseth calls Fort Hood execution by firing squad ‘justice’](https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss)（Sun, 06 Dec 2026 02:51:02 +0000） · Al Jazeera
+- [Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal](https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss)（Sun, 06 Dec 2026 02:28:16 +0000） · Al Jazeera
 
 ## 影视娱乐
-- [Billie Holiday Gets Trump Pardon for 1940s Drug Case](https://variety.com/2026/music/news/billie-holiday-trump-pardon-drug-case-1236966361/)（Sat, 05 Dec 2026 01:19:47 +0000） · Variety
-- [Phoebe Bridgers on Her ‘Primetime’ Acting Debut, and Rocking Her Original Theme Song ‘On Video’ on Tour: ‘Seeing Boyfriends or Fathers Who Got Dragged Along Headbang Is a Blast’](https://variety.com/2026/music/news/phoebe-bridgers-primetime-song-on-video-film-acting-debut-1236966342/)（Sat, 05 Dec 2026 00:54:59 +0000） · Variety
-- [Sanfic Standout ‘Hot Springs’ Boarded by Amore Cine, Behind Berlin Winner ‘The Message’ (EXCLUSIVE)](https://variety.com/2026/film/global/sanfic-standout-hot-springs-gema-films-amore-cine-1236966371/)（Sat, 05 Dec 2026 00:30:16 +0000） · Variety
-- [‘Toy Story 5’ Director Andrew Stanton on Returning to the Franchise, Exploring Jessie’s Arc, and Landing Taylor Swift](https://variety.com/2026/artisans/news/toy-story-5-andrew-stanton-jessie-arc-taylor-swift-1236966281/)（Fri, 04 Dec 2026 23:25:00 +0000） · Variety
-- [‘Spider-Man: Beyond the Spider-Verse’ Duo Phil Lord and Chris Miller Tease Old and New Variants as Eye-Popping First Footage Drops Online](https://variety.com/2026/film/news/spider-man-beyond-the-spider-verse-phil-lord-chris-miller-1236962558/)（Fri, 04 Dec 2026 23:12:11 +0000） · Variety
-- [Wilson Cruz Questions If He’s On “Forced Retirement” After “Five Years Without Substantial Work,” AI “Nipping At Those Heels”](https://deadline.com/2026/12/wilson-cruz-forced-retirement-five-years-no-substantial-work-1237241405/)（Sat, 05 Dec 2026 02:36:26 +0000） · Deadline
-- [Billy Ray Cyrus & Jason Earles To Headline Music-Themed Sitcom ‘Clyde’, Reuniting With ‘Hannah Montana’ Co-Creator Barry O’Brien](https://deadline.com/2026/12/billy-ray-cyrus-jason-earles-clyde-hannah-montana-creator-1237241285/)（Sat, 05 Dec 2026 01:18:55 +0000） · Deadline
-- [‘Sunrise On The Reaping’ Harvesting No. 1 With $21M; ‘Violent Night 2’ $13M+ WW Opening – Box Office Update](https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/)（Sat, 05 Dec 2026 00:35:00 +0000） · Deadline
-- [‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up](https://deadline.com/2026/12/spider-man-beyond-the-spider-verse-trailer-preview-phil-lord-chris-miller-1237241279/)（Sat, 05 Dec 2026 00:33:30 +0000） · Deadline
-- [‘Avengers: Doomsday’ To Pay Tribute To Chadwick Boseman, ‘Black Panther’s Letitia Wright Says](https://deadline.com/2026/12/avengers-doomsday-tribute-chadwick-boseman-letitia-wright-1237241260/)（Sat, 05 Dec 2026 00:00:52 +0000） · Deadline
-- [With ‘The Body,’ Shirley Chen Finds Vulnerability and Heart: “I’m Really Searching for That Feeling of Honesty”](https://www.hollywoodreporter.com/tv/tv-features/the-body-shirley-chen-interview-1236766306/)（Fri, 04 Dec 2026 23:40:36 +0000） · The Hollywood Reporter
-- [‘Marshals’ Boss Unpacks Kayce Dutton’s Fears, Romance Heading Into Midseason Finale: “We Need to Earn It”](https://www.hollywoodreporter.com/tv/tv-features/marshals-season-2-kayce-dutton-romance-showrunner-interview-1236769884/)（Fri, 04 Dec 2026 23:21:30 +0000） · The Hollywood Reporter
+- [Hitmakers Photo Gallery: Raye, Olivia Rodrigo, Rosalía, Cardi B, Sienna Spiro, Katseye, Justin Bieber, Hilary Duff and Other Stars Celebrate 2026’s Best](https://variety.com/gallery/hitmakers-variety-photo-gallery-raye-olivia-rodrigo/)（Sun, 06 Dec 2026 02:50:26 +0000） · Variety
+- [Katseye Accepts Variety’s Hitmakers Group of the Year Award: ‘We Hope People See Themselves in Us’](https://variety.com/2026/music/news/katseye-accepts-variety-hitmakers-group-of-the-year-1236966003/)（Sun, 06 Dec 2026 01:36:32 +0000） · Variety
+- [Cardi B Confirms a Third Album and Tour, Says She Has No Plans to Act: ‘I Just Don’t Like Doing It’](https://variety.com/2026/music/news/cardi-b-confirms-third-album-tour-no-plans-to-act-hitmakers-1236966782/)（Sun, 06 Dec 2026 01:17:12 +0000） · Variety
+- [Amanda Seyfried Says She Turned Down Hosting ‘SNL’ ‘Quite a Bit of Times’ Because Live Television Is ‘One of My Biggest Fears’](https://variety.com/2026/tv/news/amanda-seyfried-turned-down-hosting-snl-biggest-fears-1236966768/)（Sun, 06 Dec 2026 00:54:49 +0000） · Variety
+- [Drake’s ‘Fortnite’ Concert Draws 19 Million Players, Sets Record for Largest Live Event in Game’s History](https://variety.com/2026/gaming/news/drakes-fortnite-concert-draws-19-million-players-1236966764/)（Sun, 06 Dec 2026 00:43:36 +0000） · Variety
+- [Suge Knight Thinks ‘Tupac Tapes’ Interview Would Have Made Hip-Hop “Way Better Today” If Released In 1996](https://deadline.com/2026/12/suge-knight-tupac-tapes-interview-would-made-hip-hop-way-better-1237241792/)（Sun, 06 Dec 2026 03:19:17 +0000） · Deadline
+- [Meghan McCain Apologizes For Comments About Savannah Guthrie’s Thanksgiving Parade Coverage, Promises To “Do Better”](https://deadline.com/2026/12/meghan-mccain-apologizes-savannah-guthrie-thanksgiving-parade-1237241788/)（Sun, 06 Dec 2026 02:44:47 +0000） · Deadline
+- [Kate Hudson Teases ‘How to Lose a Guy in 10 Days’ Sequel Is “Cooking”](https://deadline.com/2026/12/kate-hudson-how-to-lose-a-guy-in-10-days-sequel-cooking-1237241763/)（Sun, 06 Dec 2026 00:56:09 +0000） · Deadline
+- [Amanda Seyfried Explains Why She Turned Down ‘SNL’ Hosting Spot “Quite A Bit Of Times”: “One Of My Biggest Fears”](https://deadline.com/2026/12/amanda-seyfried-turned-down-snl-quite-bit-times-1237241757/)（Sun, 06 Dec 2026 00:13:14 +0000） · Deadline
+- [‘Frisco King’: Samuel L. Jackson & Sylvester Stallone In New Clip For Paramount+ Series From Taylor Sheridan](https://deadline.com/2026/12/frisco-king-samuel-l-jackson-sylvester-stallone-paramount-plus-1237241325/)（Sun, 06 Dec 2026 00:00:00 +0000） · Deadline
+- [Drake Fortnite Concert Sets Global Digital Concert Record With 19 Million Players](https://www.hollywoodreporter.com/music/music-news/drake-fortnite-concert-global-record-digital-concert-1236770171/)（Sun, 06 Dec 2026 02:48:40 +0000） · The Hollywood Reporter
+- [McKenna Grace Was Told She Was “Too Old” to Play Daphne in Netflix’s ‘Scooby-Doo’](https://www.hollywoodreporter.com/tv/tv-news/mckenna-grace-too-old-daphne-netflix-scooby-doo-1236770150/)（Sat, 05 Dec 2026 23:49:44 +0000） · The Hollywood Reporter
 
 ## 人工智能
 - [Rethinking governance for AI at scale](https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/)（Thu, 03 Dec 2026 14:00:00 +0000） · MIT Technology Review
@@ -38,11 +38,11 @@
 - [Building the next cognitive network](https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/)（Tue, 01 Dec 2026 15:00:00 +0000） · MIT Technology Review
 - [Securing the enterprise with AI detection and response](https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/)（Tue, 01 Dec 2026 13:00:00 +0000） · MIT Technology Review
 - [Raising the stakes for enterprise networks with AI modernization](https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/)（Tue, 01 Dec 2026 12:00:00 +0000） · MIT Technology Review
+- [Brooklyn art space faces backlash after hosting Palantir holiday party](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party)（2026-12-05T17:49:05-05:00） · The Verge AI
+- [OpenAI and Anthropic found ‘weaknesses’ in internet cryptography](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)（2026-12-05T14:52:40-05:00） · The Verge AI
+- [How to train your robot, with Odyssey CEO Oliver Cameron](https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation)（2026-12-05T09:09:12-05:00） · The Verge AI
 - [Trump is flip-flopping on Jensen Huang — or is he?](https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth)（2026-12-04T13:45:03-05:00） · The Verge AI
 - [DoorDash systems were hacked using ‘automated AI tools’](https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach)（2026-12-04T12:11:26-05:00） · The Verge AI
-- [AI video can now reframe reality, making it harder than ever to tell what’s real](https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat)（2026-12-04T08:20:48-05:00） · The Verge AI
-- [Silicon Valley, is this your king?](https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress)（2026-12-04T14:15:02-05:00） · The Verge AI
-- [Rumors of the encryption AI apocalypse keep coming](https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors)（2026-12-04T17:09:09-05:00） · The Verge AI
 
 ## 商业财经
 - [Nvidia shares tumble and US markets slide on ongoing AI concerns](https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss)（Fri, 04 Dec 2026 21:14:42 GMT） · BBC Business
@@ -55,6 +55,6 @@
 - [YouTube to pay $415 million to air the Oscars in a multiyear deal](https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html)（Thu, 03 Dec 2026 23:08:47 GMT） · CNBC Business
 - [Toyota expects record RAV4 U.S. sales in 2027 after tough transition year](https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html)（Thu, 03 Dec 2026 17:12:30 GMT） · CNBC Business
 - [Victoria’s Secret to wind down operations of Adore Me brand](https://www.cnbc.com/2026/12/03/victorias-secret-adore-me-wind-down.html)（Thu, 03 Dec 2026 16:03:07 GMT） · CNBC Business
-- [London’s FTSE 100 breaks through 11,000-point barrier for first time](https://www.theguardian.com/business/2026/dec/04/london-ftse-100-breaks-11000-point-barrier-first-time)（Fri, 04 Dec 2026 11:19:09 GMT） · The Guardian Business
-- [Trump champions tech CEOs a day after Jensen Huang’s crushing Senate grilling](https://www.theguardian.com/us-news/2026/dec/04/trump-jensen-huang-tech-ceos)（Fri, 04 Dec 2026 23:51:28 GMT） · The Guardian Business
+- [Anthropic and OpenAI say they are speeding up implementation of AI safeguards](https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards)（Sat, 05 Dec 2026 19:15:21 GMT） · The Guardian Business
+- [Fears of rural revolt as farmers paid to protect nature in England could see funding cut](https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding)（Sat, 05 Dec 2026 17:00:31 GMT） · The Guardian Business
 
