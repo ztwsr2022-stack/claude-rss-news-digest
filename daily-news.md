@@ -1,36 +1,36 @@
 # 今日世界新闻
 
-更新时间：2026年12月10日 18:58（北京时间）
+更新时间：2026年12月11日 19:52（北京时间）
 
 > 免费版：每天自动收集公开新闻源，只显示标题、来源、时间和原文链接，不使用付费 AI 服务。
 
 ## 世界时政
-- [Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM](https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss)（Thu, 10 Dec 2026 05:49:20 GMT） · BBC World
-- [Why this super El Niño is raising new questions about our changing climate](https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss)（Thu, 10 Dec 2026 00:27:23 GMT） · BBC World
-- [Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal](https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss)（Thu, 10 Dec 2026 10:10:25 GMT） · BBC World
-- [Gunmen kill teacher and abduct 25 students in Nigeria school raid](https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss)（Thu, 10 Dec 2026 07:27:46 GMT） · BBC World
-- [Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support](https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss)（Wed, 09 Dec 2026 19:25:51 GMT） · BBC World
+- [Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on](https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss)（Fri, 11 Dec 2026 11:40:39 GMT） · BBC World
+- [Gadi Eisenkot is Israel's new PM – how could it change the country?](https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss)（Fri, 11 Dec 2026 00:12:22 GMT） · BBC World
+- [India-Bangladesh water treaty set to expire with no deal in sight](https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss)（Fri, 11 Dec 2026 00:42:04 GMT） · BBC World
+- ['We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef](https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss)（Thu, 10 Dec 2026 23:43:05 GMT） · BBC World
+- [Cyclone lashes Maldives after triggering floods in Sri Lanka](https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss)（Fri, 11 Dec 2026 04:17:38 GMT） · BBC World
+- [What is a US government shutdown?](https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-world-4025-rdf)（2026-12-11T10:09:00Z） · DW World
+- [Ursula von der Leyen rules out third term as EU chief](https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-world-4025-rdf)（2026-12-11T04:01:00Z） · DW World
+- [Can India's rare earth industry challenge China's dominance?](https://www.dw.com/en/can-india-s-rare-earth-industry-challenge-china-s-dominance/a-80191198?maca=en-rss-en-world-4025-rdf)（2026-12-10T14:10:00Z） · DW World
 - [How China's WTO membership changed global trade forever](https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-world-4025-rdf)（2026-12-10T10:25:00Z） · DW World
 - [EU reaches key agreement on digital euro](https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-world-4025-rdf)（2026-12-10T09:40:00Z） · DW World
-- [Nvidia chief Jensen Huang's salary slashed to $1](https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-world-4025-rdf)（2026-12-10T06:44:00Z） · DW World
-- [How Russia's war in Ukraine is changing life in Kaliningrad](https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf)（2026-12-10T05:46:00Z） · DW World
-- [What part did ChatGPT play in Canadian mass shooting?](https://www.dw.com/en/what-part-did-chatgpt-play-in-canadian-mass-shooting/a-80184856?maca=en-rss-en-world-4025-rdf)（2026-12-10T05:43:00Z） · DW World
-- [UK social media ban: child protection or surveillance?](https://www.aljazeera.com/video/newsfeed/2026/12/10/uk-social-media-ban-child-protection-or-surveillance?traffic_source=rss)（Thu, 10 Dec 2026 10:12:26 +0000） · Al Jazeera
-- [Pakistani singers behind hit ‘Alfaaz’ speak to Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/10/pakistani-singers-behind-hit-alfaaz-speak-to-al-jazeera?traffic_source=rss)（Thu, 10 Dec 2026 10:07:26 +0000） · Al Jazeera
+- [Unseated Israeli PM Netanyahu calls for protests against Eisenkot](https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss)（Fri, 11 Dec 2026 11:26:09 +0000） · Al Jazeera
+- [Sections of huge medieval church are unearthed in Sudan](https://www.aljazeera.com/video/newsfeed/2026/12/11/sections-of-huge-medieval-church-are-unearthed-in-sudan?traffic_source=rss)（Fri, 11 Dec 2026 11:11:03 +0000） · Al Jazeera
 
 ## 影视娱乐
-- [‘Chainsaw Man’ Creator’s Early Work Became Prime Video’s Emmy-Nominated ‘Tatsuki Fujimoto 17-26’ by Letting Seven Directors ‘Go All Out’](https://variety.com/2026/tv/news/chainsaw-man-creator-early-work-tatsuki-fujimoto-17-26-1236971098/)（Thu, 10 Dec 2026 10:26:01 +0000） · Variety
-- [Berlinale World Premieres Include ‘The Housekeeper’ Starring Anthony Hopkins, ‘Return of Stanley Atwell’ With Nicholas Galitzine and Beatles Series ‘Hamburg Days’](https://variety.com/2026/film/global/berlinale-the-housekeeper-return-of-stanley-atwell-1236970720/)（Thu, 10 Dec 2026 09:38:20 +0000） · Variety
-- [‘Black Doves’ Renewed for Season 3 at Netflix](https://variety.com/2026/tv/global/black-doves-renewed-season-3-at-netflix-1236970094/)（Thu, 10 Dec 2026 09:13:46 +0000） · Variety
-- [‘Makkal Kaavalan’ Star Manikandan Speaks Out as India’s Censor Board Restores Ambedkar Name: ‘A Reflection of the Casteism That Prevails in Society’ (EXCLUSIVE)](https://variety.com/2026/film/news/makkal-kaavalan-star-india-censor-board-restoring-ambedkar-name-1236971080/)（Thu, 10 Dec 2026 08:32:17 +0000） · Variety
-- [‘The Murder of JonBenét Ramsey’ Review: Netflix True Crime Series Traps Melissa McCarthy in an Airless Reenactment](https://variety.com/2026/tv/reviews/the-murder-of-jonbenet-ramsey-review-netflix-1236970424/)（Thu, 10 Dec 2026 08:01:00 +0000） · Variety
-- [Channel 4 News Cuts Jobs Amid Shift To Digital Storytelling](https://deadline.com/2026/12/channel-4-news-cuts-jobs-amid-switch-to-digital-1237246458/)（Thu, 10 Dec 2026 10:46:15 +0000） · Deadline
-- [Rep. Laura Friedman Presses For Passage Of Federal Film & TV Tax Credit, Warns Of Further Production Flight: “Our Competitors Aren’t Waiting For Us”](https://deadline.com/2026/12/film-incentive-laura-friedman-house-of-representatives-1237246187/)（Thu, 10 Dec 2026 10:00:00 +0000） · Deadline
-- [Producer Who “Laughed” During Russell Brand Assault Exits ‘I May Destroy You’ Outfit Various Artists](https://deadline.com/2026/12/jack-bayles-exits-various-artists-laughing-russell-brand-1237245610/)（Thu, 10 Dec 2026 10:00:00 +0000） · Deadline
-- [Berlin Teasers: Anthony Hopkins, Nicholas Galitzine, Ella Purnell & Rachel Zegler Films Set To Debut At 2027 Edition](https://deadline.com/2026/12/berlin-teasers-13-first-titles-2027-edition-1237246463/)（Thu, 10 Dec 2026 09:40:43 +0000） · Deadline
-- [Writers Guild Of America Payment Model Inspires Frustrated European Scribes To Take Action](https://deadline.com/2026/12/wga-federation-screenwriters-europe-payment-producers-1237242881/)（Thu, 10 Dec 2026 09:00:00 +0000） · Deadline
-- [Berlin Sets First World Premieres for 2027 Fest](https://www.hollywoodreporter.com/movies/movie-news/berlinale-name-first-2027-world-premieres-1236772795/)（Thu, 10 Dec 2026 09:39:00 +0000） · The Hollywood Reporter
-- [‘Black Doves’ Renewed for Season 3 at Netflix](https://www.hollywoodreporter.com/tv/tv-news/black-doves-season-3-renewed-keira-knightley-netflix-series-1236773689/)（Thu, 10 Dec 2026 09:00:00 +0000） · The Hollywood Reporter
+- [Sundance-Bound ‘Serra’ Boarded by Cercamon (EXCLUSIVE)](https://variety.com/2026/film/global/sundance-serra-cercamon-1236971388/)（Fri, 11 Dec 2026 11:14:01 +0000） · Variety
+- [Paolo Sorrentino Returning to TV With Netflix Series Based on ‘Everybody’s Right,’ His Novel About a Charismatic, Cocaine-Addled Pop Star](https://variety.com/2026/tv/global/paolo-sorrentino-netflix-series-everybodys-right-novel-1236972277/)（Fri, 11 Dec 2026 11:00:00 +0000） · Variety
+- [Universal Music Group, Temasek Set $800 Million Joint Venture to Buy Greater China Catalogs](https://variety.com/2026/music/news/universal-music-temasek-800-million-greater-china-music-venture-1236972298/)（Fri, 11 Dec 2026 09:58:13 +0000） · Variety
+- [‘Consumidor Final,’ a Mordant Argentinean ‘Wild Tales’-Style Thriller, Swooped on by Film Factory](https://variety.com/2026/film/global/consumidor-final-wild-tales-diego-peretti-joaquin-furriel-1236972291/)（Fri, 11 Dec 2026 09:47:15 +0000） · Variety
+- [George and Amal Clooney to Attend Vatican Christmas Concert in Rome, Where Clooney Foundation Will Be Honored](https://variety.com/2026/film/global/george-amal-clooney-vatican-christmas-concert-1236972273/)（Fri, 11 Dec 2026 09:20:52 +0000） · Variety
+- [Danish Comedian Speaks Of “Anger” Over ‘Truman Show’-Style Prank Series As TV2 Report Finds “Serious Errors And Failures”](https://deadline.com/2026/12/rasmus-wallbridge-anger-tv2-truman-show-series-1237248069/)（Fri, 11 Dec 2026 11:23:07 +0000） · Deadline
+- [Lumière Awards: First Film Breakout ‘La Gradiva’ Tops Nominations](https://deadline.com/2026/12/lumiere-awards-la-gradiva-nominations-1237248071/)（Fri, 11 Dec 2026 11:00:36 +0000） · Deadline
+- [Paolo Sorrentino Back In Business At Netflix With Series Adaptation Of ‘Everybody’s Right’](https://deadline.com/2026/12/netflix-paolo-sorrentino-everybodys-right-tv-series-1237248040/)（Fri, 11 Dec 2026 11:00:00 +0000） · Deadline
+- [Paapa Essiedu Read Alan Rickman’s Diaries While Filming ‘Harry Potter’: “He’s An Icon”](https://deadline.com/2026/12/paapa-essiedu-alan-rickman-diaries-filming-harry-potter-1237234102/)（Fri, 11 Dec 2026 09:46:09 +0000） · Deadline
+- [BBC Boss Defends Spend On Consultants As Corporation Fights For Financial Future](https://deadline.com/2026/12/bbc-boss-defends-spend-on-consultants-amid-funding-crisis-1237248037/)（Fri, 11 Dec 2026 09:13:17 +0000） · Deadline
+- [Does the U.K. Need a Tax Credit for Commercials in the Age of AI?](https://www.hollywoodreporter.com/business/business-news/does-uk-advertising-need-commercials-tax-credit-in-ai-age-1236774704/)（Fri, 11 Dec 2026 11:30:03 +0000） · The Hollywood Reporter
+- [Europe’s Animation Producers Call for Streaming Quotas for Cartoons, Kids’ Content](https://www.hollywoodreporter.com/movies/movie-news/europe-animation-wants-streaming-quotas-for-cartoons-1236774728/)（Fri, 11 Dec 2026 11:09:33 +0000） · The Hollywood Reporter
 
 ## 人工智能
 - [A landmark report forecast AI doom by 2030. We checked if it’s on track](https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/)（Wed, 09 Dec 2026 14:54:05 +0000） · MIT Technology Review
@@ -38,23 +38,23 @@
 - [The creator of Pokémon Go has built an AI model that mirrors the real world](https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/)（Tue, 08 Dec 2026 17:00:00 +0000） · MIT Technology Review
 - [AI’s cryptography scare exposed a communication problem that isn’t going away](https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/)（Mon, 07 Dec 2026 18:28:21 +0000） · MIT Technology Review
 - [OpenAI’s chief scientist: “We must establish a stopping point”](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/)（Mon, 07 Dec 2026 11:21:08 +0000） · MIT Technology Review
-- [OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others](https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations)（2026-12-09T18:19:04-05:00） · The Verge AI
-- [Matthew Prince’s security warning has turned X into crypto vs. Cloudflare](https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare)（2026-12-09T13:20:18-05:00） · The Verge AI
-- [The transition to post-quantum cryptography is urgent but confusing](https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing)（2026-12-09T12:34:17-05:00） · The Verge AI
-- [Google is rolling out its Gemini AI agent for work](https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis)（2026-12-08T21:28:57-05:00） · The Verge AI
-- [New York governor says she made ‘over 500’ reforms with the help of AI](https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms)（2026-12-09T06:21:14-05:00） · The Verge AI
+- [After outcry, Chamberlain decides it doesn’t own your data](https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property)（2026-12-11T04:07:13-05:00） · The Verge AI
+- [The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude](https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants)（2026-12-10T16:59:56-05:00） · The Verge AI
+- [Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling](https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing)（2026-12-10T16:28:16-05:00） · The Verge AI
+- [Google’s new Gemini transcription models are built right into the app](https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model)（2026-12-10T14:46:23-05:00） · The Verge AI
+- [Cryptography for normies](https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai)（2026-12-10T12:39:02-05:00） · The Verge AI
 
 ## 商业财经
-- [Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal](https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss)（Thu, 10 Dec 2026 10:10:25 GMT） · BBC Business
-- [Ofcom not 'shying away from fight' with tech firms on under-16s social media ban](https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss)（Thu, 10 Dec 2026 08:18:07 GMT） · BBC Business
-- [Federal Reserve hikes US interest rate and signals further rises likely in 2027](https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss)（Wed, 09 Dec 2026 21:02:37 GMT） · BBC Business
-- [Businesses told to patch systems over vulnerability in Microsoft software](https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss)（Wed, 09 Dec 2026 19:05:08 GMT） · BBC Business
-- [NI numbers and account information stolen in Hargreaves Lansdown cyber-attack](https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss)（Wed, 09 Dec 2026 19:19:54 GMT） · BBC Business
-- [House passes bill to ban Chinese vehicles in the U.S. through at least 2042](https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html)（Wed, 09 Dec 2026 23:24:09 GMT） · CNBC Business
-- [Federal hemp ban puts THC drinks, brewers and farmers in limbo](https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html)（Wed, 09 Dec 2026 20:15:16 GMT） · CNBC Business
-- [PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround](https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html)（Wed, 09 Dec 2026 19:05:14 GMT） · CNBC Business
-- [CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11](https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html)（Wed, 09 Dec 2026 14:24:02 GMT） · CNBC Business
-- [Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies](https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html)（Wed, 09 Dec 2026 22:35:23 GMT） · CNBC Business
-- [UK AI firm Nscale halts construction of $45bn Anthropic datacentre amid funding squeeze – business live](https://www.theguardian.com/business/live/2026/dec/10/uk-house-price-falls-demand-falters-recovery-stock-markets-ftse-fed-nvidia-latest-news-updates)（Thu, 10 Dec 2026 10:32:14 GMT） · The Guardian Business
-- [Jensen Huang to testify before the House intelligence committee](https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee)（Thu, 10 Dec 2026 10:00:24 GMT） · The Guardian Business
+- [UK economy stalls in October but overall growth robust](https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss)（Fri, 11 Dec 2026 10:07:51 GMT） · BBC Business
+- [Drivers charged up to 12p more per litre for petrol in 'blackspots'](https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss)（Fri, 11 Dec 2026 08:45:53 GMT） · BBC Business
+- [Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales](https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss)（Fri, 11 Dec 2026 11:15:53 GMT） · BBC Business
+- [More than £9bn lost to Covid fraud still to be recovered, MPs warn](https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss)（Fri, 11 Dec 2026 01:34:21 GMT） · BBC Business
+- [Should you always go to work socials?](https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss)（Fri, 11 Dec 2026 00:01:36 GMT） · BBC Business
+- [Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks](https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html)（Fri, 11 Dec 2026 09:00:01 GMT） · CNBC Business
+- [Michigan auto industry under pressure from China, Southern states](https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html)（Thu, 10 Dec 2026 21:00:01 GMT） · CNBC Business
+- [Skydance strikes exclusive partnership with James Cameron’s Lightstorm](https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html)（Thu, 10 Dec 2026 20:48:22 GMT） · CNBC Business
+- [Why Gen Z is choosing screen-free gifts this holiday season](https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html)（Thu, 10 Dec 2026 18:05:25 GMT） · CNBC Business
+- [Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai](https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html)（Thu, 10 Dec 2026 20:17:50 GMT） · CNBC Business
+- [UK economy stagnated in October despite AI growth boost; oil price hits lowest since August – business live](https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates)（Fri, 11 Dec 2026 11:39:07 GMT） · The Guardian Business
+- [BAE Systems wins £3.9bn deal with RAF weeks after revealing job cut plans](https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans)（Fri, 11 Dec 2026 08:53:06 GMT） · The Guardian Business
 
