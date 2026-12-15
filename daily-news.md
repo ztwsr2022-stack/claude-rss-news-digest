@@ -1,60 +1,60 @@
 # 今日世界新闻
 
-更新时间：2026年12月14日 18:22（北京时间）
+更新时间：2026年12月16日 00:20（北京时间）
 
 > 免费版：每天自动收集公开新闻源，只显示标题、来源、时间和原文链接，不使用付费 AI 服务。
 
 ## 世界时政
-- [China earthquake kills 61 as rescuers search for survivors in freezing weather](https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss)（Mon, 14 Dec 2026 09:43:56 GMT） · BBC World
-- [Israel's new cabinet approves inquiry into 7 October 2023 attack](https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss)（Mon, 14 Dec 2026 09:52:37 GMT） · BBC World
-- [Burnham will call out Putin if he joins G20 via video](https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss)（Mon, 14 Dec 2026 09:15:49 GMT） · BBC World
-- [Race to find survivors as dozens feared trapped in India coal mine](https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss)（Mon, 14 Dec 2026 06:57:45 GMT） · BBC World
-- [Nigeria ranks world's second-deadliest conflict nation after Ukraine](https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss)（Mon, 14 Dec 2026 10:00:36 GMT） · BBC World
-- [Organ donation: Why Germany excludes potential donors](https://www.dw.com/en/organ-donation-why-germany-excludes-potential-donors/a-80210147?maca=en-rss-en-world-4025-rdf)（2026-12-14T05:25:00Z） · DW World
-- [Serbian prosecutors probe deadly blast at explosives factory](https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-world-4025-rdf)（2026-12-13T19:29:00Z） · DW World
-- [Can India's rare earth industry challenge China's dominance?](https://www.dw.com/en/can-india-s-rare-earth-industry-challenge-china-s-dominance/a-80191198?maca=en-rss-en-world-4025-rdf)（2026-12-13T14:33:00Z） · DW World
-- [Eastern Europe can teach Germany to adapt in times of crisis](https://www.dw.com/en/eastern-europe-can-teach-germany-to-adapt-in-times-of-crisis/a-80204280?maca=en-rss-en-world-4025-rdf)（2026-12-13T07:24:00Z） · DW World
-- [HAYI terror group, active in Europe, believed to be linked to Iran](https://www.dw.com/en/hayi-terror-group-active-in-europe-believed-to-be-linked-to-iran/a-80205339?maca=en-rss-en-world-4025-rdf)（2026-12-13T07:24:00Z） · DW World
-- [UK accuses Russia of cyberattack on energy sector](https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss)（Mon, 14 Dec 2026 09:54:45 +0000） · Al Jazeera
-- [China earthquake kills at least 61 : Why Gansu region is so vulnerable](https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss)（Mon, 14 Dec 2026 09:53:22 +0000） · Al Jazeera
+- [Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20](https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss)（Tue, 15 Dec 2026 10:24:52 GMT） · BBC World
+- [What's at stake as Trump and Xi meet for the fourth time this year?](https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss)（Tue, 15 Dec 2026 08:47:52 GMT） · BBC World
+- [Russia and Ukraine begin largest prisoner exchange of the war](https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss)（Tue, 15 Dec 2026 15:28:02 GMT） · BBC World
+- [Hope and anguish as Indian miners remain trapped since Sunday](https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss)（Tue, 15 Dec 2026 07:53:41 GMT） · BBC World
+- [Tesla's self-driving system approved for whole of EU](https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss)（Tue, 15 Dec 2026 14:06:38 GMT） · BBC World
+- [Will tougher EU trade rules change Southeast Asia?](https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-world-4025-rdf)（2026-12-15T14:35:00Z） · DW World
+- [Serbia deals with aftermath of Baric disaster in a power vacuum](https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-world-4025-rdf)（2026-12-15T13:59:00Z） · DW World
+- [India-EU trade deal: The real test begins for Indian firms](https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-world-4025-rdf)（2026-12-15T13:22:00Z） · DW World
+- [International Criminal Court receives EU's Sakharov Prize](https://www.dw.com/en/international-criminal-court-receives-eu-s-sakharov-prize/a-80229812?maca=en-rss-en-world-4025-rdf)（2026-12-15T13:14:00Z） · DW World
+- [Can the US stop Nvidia's AI chips reaching China?](https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-world-4025-rdf)（2026-12-15T10:43:00Z） · DW World
+- [Planes collide at JFK Airport, injuring three](https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss)（Tue, 15 Dec 2026 16:06:23 +0000） · Al Jazeera
+- [Jerusalem Daily: Israel arrests 100 Palestinians including two journalists](https://www.aljazeera.com/video/newsfeed/2026/12/15/jerusalem-daily-israel-arrests-100-palestinians-including-two-journalists?traffic_source=rss)（Tue, 15 Dec 2026 16:01:34 +0000） · Al Jazeera
 
 ## 影视娱乐
-- [Korea Box Office: Mystery Thriller ‘White Blast’ Holds Off ‘Crayon Shin-chan’ for Fourth Straight Weekend Crown](https://variety.com/2026/film/box-office/korea-box-office-mystery-thriller-white-blast-crayon-shin-chan-1236973672/)（Mon, 14 Dec 2026 07:53:02 +0000） · Variety
-- [China Box Office: ‘Karry Wang’s Concert’ Tops Chart Ahead of ‘Les Miserables’ Adaptation](https://variety.com/2026/film/box-office/china-box-office-karry-wangs-concert-les-miserables-1236973659/)（Mon, 14 Dec 2026 06:59:03 +0000） · Variety
-- [Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party](https://variety.com/2026/film/news/jake-reiner-speaks-out-parents-death-no-argument-1236973638/)（Mon, 14 Dec 2026 02:30:19 +0000） · Variety
-- [Nithya Raman Urges Los Angeles to Drop Its Cynicism as She Becomes City’s 44th Mayor](https://variety.com/2026/politics/news/nithya-raman-los-angeles-cynicism-1236973623/)（Mon, 14 Dec 2026 01:20:35 +0000） · Variety
-- [Denis Villeneuve Says Feeling ‘So Free’ Directing ‘Dune’ Is Why He Wants to Make a James Bond Film: ‘My Job Is Just to Make a Great Bond Movie… I Adore This Idea’](https://variety.com/2026/film/news/denis-villeneuve-why-direct-bond-robert-pattinson-1236973605/)（Mon, 14 Dec 2026 00:40:08 +0000） · Variety
-- [Bel Powley: HBO’s ‘Harry Potter’ Series Shows Petunia Dursley’s Secret Love For Young Wizard](https://deadline.com/2026/12/bel-powley-hbo-harry-potter-petunia-dursley-secret-love-1237226545/)（Mon, 14 Dec 2026 09:03:49 +0000） · Deadline
-- [BBC Won’t Be Funded By “Netflix Tax,” Says Andy Burnham](https://deadline.com/2026/12/bbc-wont-be-funded-by-netflix-tax-andy-burnham-1237249334/)（Mon, 14 Dec 2026 07:20:44 +0000） · Deadline
-- [Meta Mess: Outages Hinder Instagram, WhatsApp & Other Zuckerberg Platforms Worldwide](https://deadline.com/2026/12/meta-outages-worldwide-instagram-whatsapp-zuckerberg-1237249324/)（Mon, 14 Dec 2026 06:56:46 +0000） · Deadline
-- [Korean Streaming Service Watcha Avoids Bankruptcy Following Kinolights Acquisition](https://deadline.com/2026/12/korean-streaming-watcha-kinolights-acquisition-1237249316/)（Mon, 14 Dec 2026 06:42:32 +0000） · Deadline
-- [2028 Democratic National Convention Will Take Place In Philadelphia](https://deadline.com/2026/12/2028-democratic-national-convention-philadelphia-1237249297/)（Mon, 14 Dec 2026 04:53:08 +0000） · Deadline
-- [Toronto Film Critics Association Picks ‘You Can See Everything’ as Best Film of 2026](https://www.hollywoodreporter.com/movies/movie-news/toronto-film-critics-association-2-1236775806/)（Mon, 14 Dec 2026 09:45:21 +0000） · The Hollywood Reporter
-- [Why Woody Harrelson Missed the ‘Cheers’ Reunion at the ‘NBC100’ Live Celebration](https://www.hollywoodreporter.com/tv/tv-news/why-woody-harrelson-missed-cheers-reunion-nbc100-1236775774/)（Mon, 14 Dec 2026 03:54:05 +0000） · The Hollywood Reporter
+- [Variety’s Directors on Directors Returns With Olivia Wilde, Denis Villeneuve, Greta Gerwig, Curry Barker and More](https://variety.com/2026/biz/news/directors-on-directors-olivia-wilde-denis-villenueve-1236974567/)（Tue, 15 Dec 2026 16:00:00 +0000） · Variety
+- [‘Mayor of Kingstown’ Final Season Trailer: Jeremy Renner Goes to War](https://variety.com/2026/tv/news/mayor-of-kingstown-final-season-5-trailer-jeremy-renner-1236975104/)（Tue, 15 Dec 2026 16:00:00 +0000） · Variety
+- [‘Harry Potter’ Flies Again: Inside HBO’s Biggest Gamble Yet on a 10-Year Series Starring J.K. Rowling’s Boy Wizard as Controversy Swirls](https://variety.com/2026/tv/features/harry-potter-series-hbo-10-year-plan-jk-rowling-controversy-1236974336/)（Tue, 15 Dec 2026 16:00:00 +0000） · Variety
+- [Hafsia Herzi and Sara Giraudeau Star in the Larrieu Brothers’ Psychological Drama ‘The Lightning’ (EXCLUSIVE)](https://variety.com/2026/film/global/hafsia-herzi-sara-giraudeau-larrieu-the-lightning-1236973721/)（Tue, 15 Dec 2026 15:39:34 +0000） · Variety
+- [Skydance Beat YouTube in Total TV Viewing Time in October in the U.S.](https://variety.com/2026/tv/news/skydance-beat-youtube-tv-viewing-time-october-2026-nielsen-1236975103/)（Tue, 15 Dec 2026 15:35:57 +0000） · Variety
+- [TIFF Cinematheque Sets William Greaves, Sharon Lockhart & Alain Gomis Retrospectives](https://deadline.com/2026/12/tiff-william-greaves-sharon-lockhart-retrospective-1237250642/)（Tue, 15 Dec 2026 16:00:50 +0000） · Deadline
+- [Channel 4 Boss “Unequivocally Refutes” Suggestion She Pulled Huw Edwards Doc Due To “Reputational Concerns”](https://deadline.com/2026/12/channel-4-ceo-future-huw-edwards-doc-mafs-ndas-1237250611/)（Tue, 15 Dec 2026 15:58:02 +0000） · Deadline
+- [‘Red, White & Royal Wedding’ Sets Release Date At Prime Video](https://deadline.com/2026/12/red-white-and-royal-wedding-release-date-prime-video-1237250622/)（Tue, 15 Dec 2026 15:43:06 +0000） · Deadline
+- [Dionne Warwick Announces Retirement After 66-Year Musical Career And Many Beloved Hits](https://deadline.com/2026/12/dionne-warwick-retirement-1237250591/)（Tue, 15 Dec 2026 15:34:50 +0000） · Deadline
+- [Al Pacino, Carol Burnett & Samuel L. Jackson Among Presenters And Guests For Golden Globes Special Honoring Melissa McCarthy & Sylvester Stallone](https://deadline.com/2026/12/golden-globes-presenters-melissa-mccarthy-sylvester-stallone-1237250606/)（Tue, 15 Dec 2026 15:18:21 +0000） · Deadline
+- [Brad Bird’s 30-Year Journey to Bring ‘Ray Gunn’ to the Screen](https://www.hollywoodreporter.com/movies/movie-features/brad-bird-ray-gunn-animation-30-year-journey-screen-1236775872/)（Tue, 15 Dec 2026 16:15:00 +0000） · The Hollywood Reporter
+- [Anime Blockbuster ‘Chiikawa the Movie’ Heading to U.S. Theaters (Exclusive)](https://www.hollywoodreporter.com/movies/movie-news/anime-chiikawa-the-movie-release-date-1236776999/)（Tue, 15 Dec 2026 16:00:00 +0000） · The Hollywood Reporter
 
 ## 人工智能
+- [AI taught robots to think. Now they need to learn to move.](https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/)（Tue, 15 Dec 2026 08:24:23 +0000） · MIT Technology Review
+- [We might be easier to clone than we think](https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/)（Mon, 14 Dec 2026 18:07:49 +0000） · MIT Technology Review
 - [Doctors are getting paid $500 an hour to create AI clones of themselves](https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/)（Mon, 14 Dec 2026 10:00:00 +0000） · MIT Technology Review
 - [Why dim software factories are the way forward](https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/)（Fri, 11 Dec 2026 18:23:07 +0000） · MIT Technology Review
 - [A landmark report forecast AI doom by 2030. We checked if it’s on track](https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/)（Wed, 09 Dec 2026 14:54:05 +0000） · MIT Technology Review
-- [Fraud prevention as a catalyst for growth](https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/)（Wed, 09 Dec 2026 14:22:13 +0000） · MIT Technology Review
-- [The creator of Pokémon Go has built an AI model that mirrors the real world](https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/)（Tue, 08 Dec 2026 17:00:00 +0000） · MIT Technology Review
-- [Researchers derailed AI cyberattacks with video games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games)（2026-12-12T14:13:34-05:00） · The Verge AI
-- [OpenAI’s new water and power numbers are missing the big picture](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures)（2026-12-12T12:24:57-05:00） · The Verge AI
-- [AI fan films have none of their low-budget predecessors’ human charm](https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman)（2026-12-11T17:14:33-05:00） · The Verge AI
-- [Google’s SynthID Detector is checking for C2PA metadata now](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video)（2026-12-11T18:13:05-05:00） · The Verge AI
-- [OpenAI says GPT-6.3 Astra now natively understands video and audio](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra)（2026-12-11T16:05:42-05:00） · The Verge AI
+- [Public’s new trading platform is built around AI](https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform)（2026-12-15T11:03:16-05:00） · The Verge AI
+- [In 2026, AI entertainment was still too sloppy for its own good](https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky)（2026-12-11T10:35:12-05:00） · The Verge AI
+- [Fujifilm issues warning as vibe-coded firmware goes viral](https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software)（2026-12-15T06:30:59-05:00） · The Verge AI
+- [OpenAI claims ChatGPT will use your computer faster than you can with Skydive](https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use)（2026-12-14T14:34:24-05:00） · The Verge AI
+- [Apple’s iOS 27.3 update expands Siri AI](https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability)（2026-12-14T13:32:19-05:00） · The Verge AI
 
 ## 商业财经
-- [BP agrees $3.6bn deal to exit North Sea after 60 years](https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss)（Mon, 14 Dec 2026 10:01:31 GMT） · BBC Business
-- [Meta resolves outage after Instagram, Facebook and WhatsApp go down](https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss)（Mon, 14 Dec 2026 09:52:15 GMT） · BBC Business
-- [Anthropic boss says 'we don't know how' AI models work](https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss)（Mon, 14 Dec 2026 04:45:19 GMT） · BBC Business
-- [Should I ask my family to pay towards Christmas dinner?](https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss)（Mon, 14 Dec 2026 00:01:45 GMT） · BBC Business
-- [A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'](https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss)（Sun, 13 Dec 2026 00:03:30 GMT） · BBC Business
-- [AI is changing how shoppers find gifts this holiday season](https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html)（Sun, 13 Dec 2026 13:00:01 GMT） · CNBC Business
-- ['Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres](https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html)（Sat, 12 Dec 2026 12:00:01 GMT） · CNBC Business
-- [Why the largest used car auction in the U.S. isn't worried about Carvana](https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html)（Sat, 12 Dec 2026 12:00:01 GMT） · CNBC Business
-- [FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity](https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html)（Fri, 11 Dec 2026 21:43:24 GMT） · CNBC Business
-- [U.S. hemp THC restrictions take effect after shoppers rush to stock up](https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html)（Fri, 11 Dec 2026 19:25:30 GMT） · CNBC Business
-- [Meta resolving problems after Facebook, Instagram and WhatsApp outages reported – business live](https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates)（Mon, 14 Dec 2026 09:10:04 GMT） · The Guardian Business
-- [Virgin Media O2 owners’ £2bn bid for broadband firm Netomnia blocked by CMA](https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma)（Mon, 14 Dec 2026 10:03:54 GMT） · The Guardian Business
+- [Sainsbury's hit by data breach as spate of cyber incidents continues](https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss)（Tue, 15 Dec 2026 13:07:23 GMT） · BBC Business
+- [Millions of drivers face possible payment delays after car finance compensation scheme axed](https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss)（Tue, 15 Dec 2026 13:58:14 GMT） · BBC Business
+- [Pay growth fails to outstrip price rises for first time in more than three years](https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss)（Tue, 15 Dec 2026 08:44:20 GMT） · BBC Business
+- [Tesla's self-driving system approved for whole of EU](https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss)（Tue, 15 Dec 2026 14:06:38 GMT） · BBC Business
+- [Meet the supermarket bargain hunters doing Christmas dinner for under £20](https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss)（Tue, 15 Dec 2026 15:14:24 GMT） · BBC Business
+- [Airbus to increase fuselage production in the U.S. with big North Carolina expansion](https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html)（Tue, 15 Dec 2026 16:13:49 GMT） · CNBC Business
+- [GM promotes product chief Anderson, president Reuss amid Barra succession speculation](https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html)（Tue, 15 Dec 2026 13:46:00 GMT） · CNBC Business
+- [Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations](https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html)（Tue, 15 Dec 2026 15:45:20 GMT） · CNBC Business
+- [Boeing to cut more than 800 workers in Washington state](https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html)（Mon, 14 Dec 2026 19:25:52 GMT） · CNBC Business
+- [Stellantis stock falls as automaker cuts North American production to reduce inventories, costs](https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html)（Mon, 14 Dec 2026 21:18:33 GMT） · CNBC Business
+- [‘Total embarrassment’: FCA ditches £9.1bn car finance compensation scheme](https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca)（Tue, 15 Dec 2026 16:06:15 GMT） · The Guardian Business
+- [Scotland to oppose Burnham’s plans to cut UK electric vehicle targets](https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets)（Tue, 15 Dec 2026 13:59:24 GMT） · The Guardian Business
 
