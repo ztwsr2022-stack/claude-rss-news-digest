@@ -1,60 +1,60 @@
 # 今日世界新闻
 
-更新时间：2026年12月17日 10:56（北京时间）
+更新时间：2026年12月18日 09:53（北京时间）
 
 > 免费版：每天自动收集公开新闻源，只显示标题、来源、时间和原文链接，不使用付费 AI 服务。
 
 ## 世界时政
-- [Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says](https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss)（Thu, 17 Dec 2026 01:00:52 GMT） · BBC World
-- [US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap](https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss)（Wed, 16 Dec 2026 14:22:58 GMT） · BBC World
-- [Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal](https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss)（Thu, 17 Dec 2026 00:59:09 GMT） · BBC World
-- [US Supreme Court to review E Jean Carroll judgement against Trump](https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss)（Wed, 16 Dec 2026 21:50:42 GMT） · BBC World
-- [France's National Rally criticised over plan to attend tribute to Auschwitz survivor](https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss)（Wed, 16 Dec 2026 14:21:56 GMT） · BBC World
-- [Ukraine wants to boost mobilization despite war fatigue](https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-world-4025-rdf)（2026-12-16T20:36:00Z） · DW World
-- [Could US President Trump push for military intervention in Cuba?](https://www.dw.com/en/could-us-president-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-world-4025-rdf)（2026-12-16T17:22:00Z） · DW World
-- [Iran: How war and poverty are militarizing classrooms](https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-world-4025-rdf)（2026-12-16T14:31:00Z） · DW World
-- [India-US trade deal: What's at stake for the Indian economy?](https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-world-4025-rdf)（2026-12-16T14:27:00Z） · DW World
-- [Cocaine consumption on the rise in Europe, US, Australia](https://www.dw.com/en/cocaine-consumption-on-the-rise-in-europe-us-australia/a-80231650?maca=en-rss-en-world-4025-rdf)（2026-12-16T07:08:00Z） · DW World
-- [France’s top court rejects Marine Le Pen’s graft case challenge](https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss)（Thu, 17 Dec 2026 02:30:51 +0000） · Al Jazeera
-- [Far-right Tommy Robinson avoids jail for harassing journalists](https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists?traffic_source=rss)（Thu, 17 Dec 2026 02:20:35 +0000） · Al Jazeera
+- [New Epstein files bill becomes law after US Congress overrides Trump veto](https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss)（Thu, 17 Dec 2026 23:57:19 GMT） · BBC World
+- [Sara Duterte ousted as Philippines vice-president and banned from politics](https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss)（Thu, 17 Dec 2026 11:20:14 GMT） · BBC World
+- ['Chaos phase of cyber security is here' - how one AI tool is supercharging hacking](https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss)（Fri, 18 Dec 2026 00:32:48 GMT） · BBC World
+- [Israel's new government condemned for advancing plans for 3,000 settler homes](https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss)（Thu, 17 Dec 2026 15:55:52 GMT） · BBC World
+- [Five countries first to receive cash from UN loss and damage climate fund](https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss)（Thu, 17 Dec 2026 16:38:34 GMT） · BBC World
+- [Israel-Syria security deal in high demand, but details still unclear](https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-world-4025-rdf)（2026-12-17T19:32:00Z） · DW World
+- [ECB raises interest rates again amid Iran war energy inflation](https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-rdf)（2026-12-17T14:54:00Z） · DW World
+- [Companies exploit lack of labor rights for remote workers in Pakistan](https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-world-4025-rdf)（2026-12-17T14:28:00Z） · DW World
+- [India's energy security faces major test amid Middle East conflict](https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-world-4025-rdf)（2026-12-17T14:27:00Z） · DW World
+- [Is China's AI boom starting to show signs of being a bubble?](https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-world-4025-rdf)（2026-12-17T11:07:00Z） · DW World
+- [Canada suggests Iran link to Toronto shootings, offers few details](https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss)（Fri, 18 Dec 2026 01:28:51 +0000） · Al Jazeera
+- [Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity](https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss)（Fri, 18 Dec 2026 01:20:38 +0000） · Al Jazeera
 
 ## 影视娱乐
-- [Javier Bardem’s ‘The Beloved’ and Cannes Winner ‘Minotaur’ to Bookend India’s Ajanta-Ellora Festival (EXCLUSIVE)](https://variety.com/2026/film/festivals/javier-bardem-beloved-india-ajanta-ellora-festival-1236976806/)（Thu, 17 Dec 2026 02:30:00 +0000） · Variety
-- [‘Avengers: Doomsday’ Director Says It’s ‘Not a Safe Movie’ and Was ‘Made’ for Fans: ‘Form Your Own Opinions. Get Angry. Argue. Take Ownership’](https://variety.com/2026/film/news/avengers-doomsday-director-not-safe-made-for-fans-1236977556/)（Thu, 17 Dec 2026 02:22:58 +0000） · Variety
-- [Howard Stanton Ex, Former Movie Gaffer, Dies at 95](https://variety.com/2026/film/news/howard-stanton-ex-dead-movie-gaffer-1236977200/)（Thu, 17 Dec 2026 00:55:59 +0000） · Variety
-- [Clark Gable Resurrected by AI to Star in Microdrama; Actor’s Son Defends the Choice: ‘A Great Way to Keep My Father’s Legacy Alive’](https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/)（Thu, 17 Dec 2026 00:48:10 +0000） · Variety
-- [Film Independent Will ‘Not Be Programming’ Screenings at LACMA’s New Steve Tisch Theater Amid Epstein Connection](https://variety.com/2026/film/news/film-independent-lacma-steve-tisch-theater-epstein-1236977322/)（Thu, 17 Dec 2026 00:24:43 +0000） · Variety
-- [Clark Gable Set For His First Screen Role In 65 Years — Well, The AI Version Of Him](https://deadline.com/2026/12/clark-gable-ai-microdrama-series-1237252780/)（Thu, 17 Dec 2026 02:26:47 +0000） · Deadline
-- [‘The View’ Hosts Tell Charles Barkley He’s “Always Been Welcome” After He Calls Them “Bitter Women”: “I Think He’s Hilarious”](https://deadline.com/2026/12/the-view-hosts-charles-barkley-always-welcome-1237252757/)（Thu, 17 Dec 2026 02:24:16 +0000） · Deadline
-- [Everything We Know About ‘The Housemaid’s Secret’ Film So Far](https://deadline.com/feature/the-housemaid-2-movie-news-updates-sequel-adaptation-1237045522/)（Thu, 17 Dec 2026 02:12:18 +0000） · Deadline
-- [Alan Cumming & ‘Romy & Michele 2’ Writer Agreed To Make Sandy “Gay Or Bi” In Sequel: “Sandy And I Have Both Blossomed”](https://deadline.com/2026/12/alan-cumming-romy-michele-2-writer-make-sandy-gay-bi-1237252723/)（Thu, 17 Dec 2026 00:53:30 +0000） · Deadline
-- [Sex Pistols’ Steve Jones Hospitalized With Heart Issues Moments Before Scheduled Show](https://deadline.com/2026/12/sex-pistols-steve-jones-hospitalized-heart-issues-1237252695/)（Thu, 17 Dec 2026 00:21:00 +0000） · Deadline
-- [‘Doomsday’ Explosion: How Did Marvel Studios Ignite the Box Office After Fatigue Debate?](https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-dune-part-three-dunesday-1236778758/)（Thu, 17 Dec 2026 01:41:39 +0000） · The Hollywood Reporter
-- [Five Things to Know About the States’ Lawsuit Against the AI Giants](https://www.hollywoodreporter.com/business/digital/states-sue-ag-ai-companies-why-1236778944/)（Thu, 17 Dec 2026 00:18:08 +0000） · The Hollywood Reporter
+- [‘Avengers: Doomsday’ Ending Explained: (SPOILER) Returns and What That Credits Scene Means for ‘Secret Wars’](https://variety.com/lists/avengers-doomsday-ending-tony-stark-red-hulk-credits-scene-explained/)（Fri, 18 Dec 2026 01:30:00 +0000） · Variety
+- [Matt Damon Jokes He’s a Better Actor Than Ben Affleck Because His ‘The Rip’ Character Scored Higher With Netflix Data Team](https://variety.com/2026/film/news/matt-damon-better-actor-ben-affleck-1236978598/)（Fri, 18 Dec 2026 01:19:09 +0000） · Variety
+- [‘Drag Race Philippines All Stars’ Edition to Premiere on WOW Presents Plus in 2027 (EXCLUSIVE)](https://variety.com/2026/artisans/news/drag-race-philippines-all-stars-edition-2027-1236978356/)（Fri, 18 Dec 2026 01:00:00 +0000） · Variety
+- [Oscar Predictions: ‘You Can See Everything,’ Christopher Nolan, John Malkovich and Julianne Moore Lead as Precursors Head Into Holiday Break](https://variety.com/lists/2027-oscars-predictions/)（Fri, 18 Dec 2026 00:05:00 +0000） · Variety
+- [Is ‘Digger’ Back From the Dead? Five Oscar Shortlists Have Tom Cruise’s Box Office Bomb in the Best Picture Conversation](https://variety.com/2026/film/awards/digger-oscars-best-picture-tom-cruise-inarritu-shortlists-1236978442/)（Thu, 17 Dec 2026 23:46:58 +0000） · Variety
+- [Robert Pattinson Remaking ‘The Hidden’ 1987 Sci-Fi Thriller With Matt Reeves](https://deadline.com/2026/12/robert-pattinson-remaking-the-hidden-matt-reeves-1237253859/)（Fri, 18 Dec 2026 01:41:20 +0000） · Deadline
+- [Joy Behar Taking A Step Back From ‘The View’ Amid Shoulder Recovery: “I’ll Be Here Once In A While, But Not Every Day”](https://deadline.com/2026/12/joy-behar-step-back-the-view-shoulder-recovery-1237253813/)（Fri, 18 Dec 2026 00:32:45 +0000） · Deadline
+- [Verdict Reached In ‘Scrubs’ Producer Eric Weinberg’s Multiple Rape & Sex Crimes Trial](https://deadline.com/2026/12/scrubs-producer-rape-trial-to-jury-1237244548/)（Fri, 18 Dec 2026 00:15:00 +0000） · Deadline
+- [Letitia Wright Says Marvel Cut “Hella Fight Scenes” From ‘Avengers: Doomsday’](https://deadline.com/2026/12/letitia-wright-marvel-cut-hella-fight-scenes-avengers-doomsday-1237253735/)（Fri, 18 Dec 2026 00:10:19 +0000） · Deadline
+- [‘The Gilded Age’ Hits Another Series High Viewership Ahead Of Season 4 Finale On HBO](https://deadline.com/2026/12/the-gilded-age-ratings-viewership-record-episode-407-1237253696/)（Thu, 17 Dec 2026 23:50:09 +0000） · Deadline
+- [David Letterman and Julia Roberts Reunite for First Time in Decade — and Dropped Paint Off Rooftop](https://www.hollywoodreporter.com/tv/tv-news/david-letterman-julia-roberts-reunite-netflix-show-painting-1236779112/)（Fri, 18 Dec 2026 01:45:38 +0000） · The Hollywood Reporter
+- [Robert Pattinson, Matt Reeves to Produce ‘The Hidden’ Remake at New Line (Exclusive)](https://www.hollywoodreporter.com/movies/movie-news/robert-pattinson-the-hidden-remake-1236774853/)（Fri, 18 Dec 2026 00:17:34 +0000） · The Hollywood Reporter
 
 ## 人工智能
+- [These 10 charts show what changed in AI in 2026](https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/)（Thu, 17 Dec 2026 09:40:09 +0000） · MIT Technology Review
 - [Bots have taken over the internet. The data confirms it](https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/)（Wed, 16 Dec 2026 14:00:00 +0000） · MIT Technology Review
 - [Modernizing enterprise infrastructure for AI](https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/)（Wed, 16 Dec 2026 13:30:00 +0000） · MIT Technology Review
 - [Making data security an advantage in the AI era](https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/)（Wed, 16 Dec 2026 13:00:00 +0000） · MIT Technology Review
 - [AI taught robots to think. Now they need to learn to move.](https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/)（Tue, 15 Dec 2026 08:24:23 +0000） · MIT Technology Review
-- [We might be easier to clone than we think](https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/)（Mon, 14 Dec 2026 18:07:49 +0000） · MIT Technology Review
-- [You can talk to Muse on Meta’s AI smart glasses now](https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse)（2026-12-16T13:00:15-05:00） · The Verge AI
-- [Google scraps plan to force schools to allow AI summaries to use search](https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc)（2026-12-16T15:13:54-05:00） · The Verge AI
-- [OpenAI thinks AI agents need to get simpler](https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview)（2026-12-16T13:36:51-05:00） · The Verge AI
-- [Photoshop and Lightroom will let you disable generative AI](https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai)（2026-12-16T10:45:27-05:00） · The Verge AI
-- [States sue AI giants to halt ‘ultrahazardous’ AI development](https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity)（2026-12-16T08:13:06-05:00） · The Verge AI
+- [Congress found a guy they’re madder at than Jensen Huang](https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing)（2026-12-17T16:56:23-05:00） · The Verge AI
+- [People are going viral turning GPT-6.3 Astra into a surveillance machine](https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine)（2026-12-17T19:37:57-05:00） · The Verge AI
+- [You can use Claude to dictate text in other apps and websites now](https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation)（2026-12-17T13:38:15-05:00） · The Verge AI
+- [Signal’s Meredith Whittaker warns AI could end private messaging within two years](https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption)（2026-12-17T14:13:08-05:00） · The Verge AI
+- [Who’s responsible for what an AI agent does with your money? No one’s sure](https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law)（2026-12-16T17:15:17-05:00） · The Verge AI
 
 ## 商业财经
-- [Interest rate vote on knife-edge ahead of decision](https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss)（Thu, 17 Dec 2026 00:07:29 GMT） · BBC Business
-- [Burnham to unveil 10-year plan to 'put power back into people's hands'](https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss)（Wed, 16 Dec 2026 22:31:12 GMT） · BBC Business
-- [My £83 a year pension forecast was a shock - it's never too late to start saving](https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss)（Thu, 17 Dec 2026 00:10:30 GMT） · BBC Business
-- [Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress](https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss)（Thu, 17 Dec 2026 00:18:13 GMT） · BBC Business
-- [Google to pay record $1bn over 'pushing' AI tools on children and schools](https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss)（Wed, 16 Dec 2026 21:15:58 GMT） · BBC Business
-- [Senate passes bill banning Chinese automakers in U.S. through at least 2042](https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html)（Thu, 17 Dec 2026 00:52:38 GMT） · CNBC Business
-- [Can the government, and billions of dollars, make flying safer and more efficient?](https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html)（Wed, 16 Dec 2026 18:35:10 GMT） · CNBC Business
-- [Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken](https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html)（Wed, 16 Dec 2026 23:48:39 GMT） · CNBC Business
-- [United Airlines taps former American exec Raja to run lucrative loyalty program](https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html)（Wed, 16 Dec 2026 17:57:28 GMT） · CNBC Business
-- [No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027](https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html)（Wed, 16 Dec 2026 16:59:29 GMT） · CNBC Business
-- [FCA chair backs chief executive after shock cancellation of £9.1bn compensation scheme](https://www.theguardian.com/business/2026/dec/16/fca-chair-backs-chief-executive-data-error-leads-to-shock-cancellation-of-91bn-compensation-scheme)（Wed, 16 Dec 2026 18:34:15 GMT） · The Guardian Business
-- [UK inflation holds at 3.6% despite pressure from fuel and energy prices](https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates)（Wed, 16 Dec 2026 08:27:48 GMT） · The Guardian Business
+- [Why some cyclists run red lights - and what could stop them](https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss)（Fri, 18 Dec 2026 00:01:55 GMT） · BBC Business
+- [House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details](https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss)（Thu, 17 Dec 2026 20:47:12 GMT） · BBC Business
+- [Housing, health and welfare: BBC reporters on what PM's plan means for you](https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss)（Thu, 17 Dec 2026 17:26:57 GMT） · BBC Business
+- [Interest rates held at 4% in knife-edge vote but February rise possible](https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss)（Thu, 17 Dec 2026 15:34:08 GMT） · BBC Business
+- [Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing](https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss)（Thu, 17 Dec 2026 23:22:33 GMT） · BBC Business
+- [Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel](https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html)（Thu, 17 Dec 2026 17:13:25 GMT） · CNBC Business
+- [Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise](https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html)（Thu, 17 Dec 2026 21:13:23 GMT） · CNBC Business
+- [Congress passes bill banning Chinese vehicles in U.S., sends to Trump](https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html)（Thu, 17 Dec 2026 19:58:18 GMT） · CNBC Business
+- [Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains](https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html)（Thu, 17 Dec 2026 14:46:22 GMT） · CNBC Business
+- [JPMorgan's bankers for the ultra rich are getting a small army of AI agents](https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html)（Thu, 17 Dec 2026 14:30:01 GMT） · CNBC Business
+- [Bank of England leaves interest rates on hold at 4%](https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy)（Thu, 17 Dec 2026 16:19:44 GMT） · The Guardian Business
+- [Failing water companies to become public-owned or not for profit, says Burnham](https://www.theguardian.com/business/2026/dec/17/failing-water-companies-public-owned-not-for-profit-burnham-10-year-plan)（Thu, 17 Dec 2026 15:32:21 GMT） · The Guardian Business
 
