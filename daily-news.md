@@ -1,60 +1,60 @@
 # 今日世界新闻
 
-更新时间：2026年12月21日 09:44（北京时间）
+更新时间：2026年12月22日 11:38（北京时间）
 
 > 免费版：每天自动收集公开新闻源，只显示标题、来源、时间和原文链接，不使用付费 AI 服务。
 
 ## 世界时政
-- [Tens of thousands of Hezbollah supporters stage mass protest in central Beirut](https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss)（Sun, 20 Dec 2026 17:57:08 GMT） · BBC World
-- [Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says](https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss)（Sun, 20 Dec 2026 22:19:15 GMT） · BBC World
-- [Israeli PM Eisenkot says government 'will not surrender' after protests turn violent](https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss)（Sun, 20 Dec 2026 11:14:22 GMT） · BBC World
-- [Serbia seeks international help to investigate factory explosion](https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss)（Sun, 20 Dec 2026 02:00:53 GMT） · BBC World
-- [Maldives says it has documents showing historic claim to Chagos Islands](https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss)（Sun, 20 Dec 2026 13:11:23 GMT） · BBC World
+- [US Congress passes AI chip export restrictions in wake of Nvidia scandal](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss)（Tue, 22 Dec 2026 01:35:15 GMT） · BBC World
+- [Ukrainians in 'tormented city' see life upended by Russian strikes](https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss)（Mon, 21 Dec 2026 18:35:49 GMT） · BBC World
+- [Large mosaic unearthed at school where Aristotle taught Alexander the Great](https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss)（Mon, 21 Dec 2026 17:59:27 GMT） · BBC World
+- [Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace](https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss)（Mon, 21 Dec 2026 22:44:35 GMT） · BBC World
+- [Two polar bears killed in Iceland after rare sighting in country](https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss)（Mon, 21 Dec 2026 18:58:37 GMT） · BBC World
+- [Why Asia continues to struggle with deadly mining accidents](https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-world-4025-rdf)（2026-12-21T13:44:00Z） · DW World
+- [Why are Iran's top universities slipping in the rankings?](https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-world-4025-rdf)（2026-12-21T13:36:00Z） · DW World
 - [Ukrainian Holodomor survivor, 102, remembers losing family to famine](https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf)（2026-12-20T19:05:00Z） · DW World
 - [Ukraine says fresh strikes on Crimean Bridge have fully cut transport](https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf)（2026-12-20T19:04:00Z） · DW World
 - [Companies exploit lack of labor rights for remote workers in Pakistan](https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-world-4025-rdf)（2026-12-20T12:52:00Z） · DW World
-- [Austrian aid group supports Romania's poorest children](https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-world-4025-rdf)（2026-12-20T08:07:00Z） · DW World
-- [Christmas in Ukraine: Bombarded by Russia and hoping for a miracle](https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-world-4025-rdf)（2026-12-19T20:47:00Z） · DW World
-- [US Senate confirms more than 100 Trump nominees before GOP loses majority](https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss)（Mon, 21 Dec 2026 01:19:57 +0000） · Al Jazeera
-- [Hezbollah chief Naim Qassem says 10,000 killed by Israel](https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss)（Mon, 21 Dec 2026 00:51:23 +0000） · Al Jazeera
+- [Anthropic updates Claude ‘constitution’ to curb AI misuse](https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss)（Tue, 22 Dec 2026 03:24:09 +0000） · Al Jazeera
+- [UN Security Council recommends Catherine Pollard as interim chief](https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss)（Tue, 22 Dec 2026 03:03:14 +0000） · Al Jazeera
 
 ## 影视娱乐
-- [‘Harry Potter’ Actor Janet McTeer Says She’s ‘Deeply Supportive’ of the Trans Community Ahead of the Show’s Premiere: ‘It’s a Very Emotional Issue’](https://variety.com/2026/tv/news/harry-potter-janet-mcteer-trans-community-support-1236980873/)（Mon, 21 Dec 2026 01:18:27 +0000） · Variety
-- [‘Young Sheldon’ Workers Are ‘Driving Ubers’ and ‘Losing Their Insurance’ Because of Hollywood’s Production Exodus, Says Annie Potts: ‘It’s Just Got to Change’](https://variety.com/2026/tv/news/young-sheldon-losing-insurance-hollywoods-production-exodus-1236980801/)（Mon, 21 Dec 2026 00:19:47 +0000） · Variety
-- [‘Real Housewives of Beverly Hills’ Star Bozoma Saint John Hospitalized After Falling 3 Stories During Honeymoon: ‘It’s a Miracle I Survived’](https://variety.com/2026/tv/news/real-housewives-beverly-hills-bozoma-saint-john-hospitalized-1236980784/)（Sun, 20 Dec 2026 23:02:08 +0000） · Variety
-- [‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’](https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745/)（Sun, 20 Dec 2026 21:47:02 +0000） · Variety
-- [Olivia Rodrigo’s ‘You Seem Pretty Sad for a Girl So in Love’ Becomes Longest-Running No. 1 Album of 2026](https://variety.com/2026/music/news/olivia-rodrigo-you-seem-pretty-sad-longest-at-no-1-in-2026-1236980732/)（Sun, 20 Dec 2026 20:36:33 +0000） · Variety
-- [Tom Cruise Supports ‘Dunesday’ With Cinema Double Feature: “I Am All In”](https://deadline.com/2026/12/tom-cruise-supports-dunesday-cinema-double-feature-1237255364/)（Sun, 20 Dec 2026 23:42:14 +0000） · Deadline
-- [‘Doomsday’ Success: Marvel Boss Gives Shoutout To Theater Workers As “Heroes Behind The Scenes,” Congrats ‘Dune 3’; Russo Brothers Thank Fans](https://deadline.com/2026/12/doomsday-kevin-feige-russo-brothers-theater-workers-1237255355/)（Sun, 20 Dec 2026 22:33:02 +0000） · Deadline
-- [‘RHOBH’s Bozoma Saint John Suffers “Devastating & Severe Injuries” In 3-Story Fall On Honeymoon](https://deadline.com/2026/12/rhobh-bozoma-saint-john-injuries-3-story-fall-honeymoon-1237255350/)（Sun, 20 Dec 2026 22:21:39 +0000） · Deadline
-- [‘Avengers: Doomsday’: All The Box Office Records Broken & Milestones](https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/)（Sun, 20 Dec 2026 22:00:12 +0000） · Deadline
-- [Timothée Chalamet’s ‘SNL’ Rallying Cry For AI Guardrails Draws Praise From Elizabeth Warren, Chuck Schumer & More: “We Need To Rein In AI”](https://deadline.com/2026/12/timothee-chalamet-snl-ai-guardrails-praise-1237255339/)（Sun, 20 Dec 2026 21:39:37 +0000） · Deadline
-- [‘Avengers: Doomsday’: Who Dies in the Marvel Blockbuster](https://www.hollywoodreporter.com/lists/avengers-doomsday-character-deaths-who-died/)（Mon, 21 Dec 2026 00:32:15 +0000） · The Hollywood Reporter
-- [New York Cinema Hilariously Re-Creates ‘Avengers: Doomsday’ Post-Credits Scene After Disney Draws Backlash From Moviegoers](https://www.hollywoodreporter.com/movies/movie-news/fake-avengers-doomsday-post-credits-scene-disney-backlash-1236781028/)（Sun, 20 Dec 2026 23:26:47 +0000） · The Hollywood Reporter
+- [Gene Jankowski, Former CBS Broadcast Group President Who Championed Hits Like ‘Dallas,’ Dies at 92](https://variety.com/2026/tv/news/gene-jankowski-dies-dead-cbs-broadcast-group-president-1236982083/)（Tue, 22 Dec 2026 02:00:00 +0000） · Variety
+- [‘Avengers: Doomsday’ Post-Credit Scene Added to All Showings After Infinity Vision Exclusivity](https://variety.com/2026/film/news/avengers-doomsday-post-credit-scene-added-all-showings-1236982046/)（Tue, 22 Dec 2026 01:33:26 +0000） · Variety
+- [Richard Portnow, ‘The Sopranos’ Actor, Dies at 79](https://variety.com/2026/tv/people-news/richard-portnow-dead-sopranos-actor-1236982012/)（Tue, 22 Dec 2026 00:54:33 +0000） · Variety
+- [Britney Spears Defends Justin Timberlake and Says She Wrote Her Memoir for ‘Business Purposes’: ‘I Wish People Would Leave Justin Alone’](https://variety.com/2026/music/news/britney-spears-defends-justin-timberlake-memoir-business-1236981933/)（Mon, 21 Dec 2026 23:49:40 +0000） · Variety
+- [Daniel Radcliffe Says ‘I Don’t Want to Be’ Harry Potter Again: ‘I Just Don’t Have the Desire’ to Return for ‘Cursed Child’](https://variety.com/2026/film/news/daniel-radcliffe-rejects-harry-potter-return-cursed-child-1236981863/)（Mon, 21 Dec 2026 22:32:47 +0000） · Variety
+- [David Corenswet On Why He Thinks ‘Superman’ Sequel Is Better & How ‘Man Of Tomorrow’ Will Explore “Deeper” Relationship With Lex Luthor](https://deadline.com/2026/12/david-corenswet-superman-sequel-man-of-tomorrow-lex-luthor-1237256313/)（Tue, 22 Dec 2026 03:10:44 +0000） · Deadline
+- [Tom Holland Recalls “Horrendous” ‘Spider-Man: Brand New Day’ Edit After First Audience Test Screening](https://deadline.com/2026/12/tom-holland-spider-man-brand-new-day-edit-screening-1237256288/)（Tue, 22 Dec 2026 02:10:07 +0000） · Deadline
+- [Gene Jankowski Dies: Former CBS President Was 92](https://deadline.com/2026/12/gene-jankowski-dead-cbs-president-1237256258/)（Tue, 22 Dec 2026 02:00:10 +0000） · Deadline
+- [Great North Scribes Deal: Writers Guild Canada Reach Extension Pact With Film & TV Producers](https://deadline.com/2026/12/writers-guild-canada-tentative-agreement-1237256149/)（Tue, 22 Dec 2026 01:40:21 +0000） · Deadline
+- [Richard Portnow Dies: ‘The Sopranos’ Actor Was 79](https://deadline.com/2026/12/richard-portnow-dead-the-sopranos-actor-1237256196/)（Tue, 22 Dec 2026 01:05:04 +0000） · Deadline
+- [The 30 Best K-pop Songs of 2026](https://www.hollywoodreporter.com/lists/best-k-pop-songs-2026/)（Tue, 22 Dec 2026 03:35:17 +0000） · The Hollywood Reporter
+- [New York Theater Employee Reveals Himself as the Brainchild Behind Hilarious Re-Creation of ‘Avengers: Doomsday’ Post-Credits Scene](https://www.hollywoodreporter.com/movies/movie-news/creator-funny-avengers-doomsday-post-credits-scene-revealed-1236781870/)（Tue, 22 Dec 2026 02:42:20 +0000） · The Hollywood Reporter
 
 ## 人工智能
+- [Why biologists sense an AI reckoning ahead](https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/)（Mon, 21 Dec 2026 19:26:41 +0000） · MIT Technology Review
 - [These 10 charts show what changed in AI in 2026](https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/)（Thu, 17 Dec 2026 09:40:09 +0000） · MIT Technology Review
 - [Bots have taken over the internet. The data confirms it](https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/)（Wed, 16 Dec 2026 14:00:00 +0000） · MIT Technology Review
 - [Modernizing enterprise infrastructure for AI](https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/)（Wed, 16 Dec 2026 13:30:00 +0000） · MIT Technology Review
 - [Making data security an advantage in the AI era](https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/)（Wed, 16 Dec 2026 13:00:00 +0000） · MIT Technology Review
-- [AI taught robots to think. Now they need to learn to move.](https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/)（Tue, 15 Dec 2026 08:24:23 +0000） · MIT Technology Review
-- [OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem)（2026-12-20T06:59:15-05:00） · The Verge AI
-- [The year AI got better, and the backlash got worse](https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review)（2026-12-20T18:34:02-05:00） · The Verge AI
-- [Of course AI can’t make GTA VI](https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games)（2026-12-18T19:45:16-05:00） · The Verge AI
-- [Our favorite Installer things of 2026](https://www.theverge.com/tech/1059462/best-things-installer-2026)（2026-12-19T13:42:05-05:00） · The Verge AI
-- [ChatGPT’s Skydive voice control is now on Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control)（2026-12-18T18:04:08-05:00） · The Verge AI
+- [Nvidia scandal propels Congress to crack down on chip exports](https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia)（2026-12-21T18:05:26-05:00） · The Verge AI
+- [Anthropic debuts new models with controversial restrictions on AI research](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions)（2026-12-21T15:35:21-05:00） · The Verge AI
+- [Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI](https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic)（2026-12-21T10:19:38-05:00） · The Verge AI
+- [Instinct is the first AI agent given access to Amazon listings](https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration)（2026-12-21T08:30:22-05:00） · The Verge AI
+- [When we look at AI all we see is ourselves](https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know)（2026-12-21T08:39:12-05:00） · The Verge AI
 
 ## 商业财经
-- [I asked an AI bot to make my phone calls. Here's what happened](https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss)（Sun, 20 Dec 2026 00:40:33 GMT） · BBC Business
-- [Iran bans sale of GTA 6 over violence and nudity](https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss)（Sun, 20 Dec 2026 09:37:08 GMT） · BBC Business
-- [Cartel of building firms overcharged for schools and hospitals, regulator says](https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss)（Fri, 18 Dec 2026 12:20:42 GMT） · BBC Business
-- [Huge demand for Grand Theft Auto VI drives up shop sales](https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss)（Fri, 18 Dec 2026 10:28:56 GMT） · BBC Business
-- [Why some cyclists run red lights - and what could stop them](https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss)（Fri, 18 Dec 2026 00:01:55 GMT） · BBC Business
+- [US Congress passes AI chip export restrictions in wake of Nvidia scandal](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss)（Tue, 22 Dec 2026 01:35:15 GMT） · BBC Business
+- [US passes bill to ban prediction market bets on death and war](https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss)（Tue, 22 Dec 2026 02:55:57 GMT） · BBC Business
+- ['They could end up being your boss': The risks and rewards of workplace romances](https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss)（Tue, 22 Dec 2026 00:01:13 GMT） · BBC Business
+- [Microsoft boss calls out 'ever-increasing tax' created by new AI models](https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss)（Mon, 21 Dec 2026 20:46:23 GMT） · BBC Business
+- [Keep the labels and sell it straight away - how to make money from unwanted Christmas presents](https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss)（Mon, 21 Dec 2026 00:43:14 GMT） · BBC Business
+- [Capital One to buy Cars.com for about $993 million](https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html)（Mon, 21 Dec 2026 21:05:55 GMT） · CNBC Business
+- ['Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations](https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html)（Sun, 20 Dec 2026 18:18:29 GMT） · CNBC Business
 - [Airlines bet on the rich like never before to fuel profits for years to come](https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html)（Sun, 20 Dec 2026 13:08:38 GMT） · CNBC Business
 - [Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend](https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html)（Fri, 18 Dec 2026 17:50:23 GMT） · CNBC Business
 - [Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound](https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html)（Fri, 18 Dec 2026 15:57:44 GMT） · CNBC Business
-- [Nike misses earnings and revenue estimates as sales drop in all key markets](https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html)（Thu, 17 Dec 2026 22:15:31 GMT） · CNBC Business
-- [Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel](https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html)（Sun, 20 Dec 2026 13:07:37 GMT） · CNBC Business
-- [Sellafield nuclear waste dump cleanup cost jumps £40bn in a year](https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year)（Sun, 20 Dec 2026 07:00:02 GMT） · The Guardian Business
-- [Who is the Blackburn property tycoon behind Poundland’s rescue?](https://www.theguardian.com/business/2026/dec/20/blackburn-property-tycoon-poundland-salim-patel-adhan-group)（Sun, 20 Dec 2026 14:00:07 GMT） · The Guardian Business
+- [AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows](https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036)（Tue, 22 Dec 2026 00:01:48 GMT） · The Guardian Business
+- [EU and UK agree to suspend tariffs on each other’s EV exports](https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit)（Mon, 21 Dec 2026 15:07:24 GMT） · The Guardian Business
 
